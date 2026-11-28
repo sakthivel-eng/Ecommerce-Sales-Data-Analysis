@@ -1,0 +1,1001 @@
+order_id,customer_name,email,phone,city,order_date,product,category,quantity,price,discount_pct,payment_method,status
+1001,  Sanjay Gupta ,SANJAY.GUPTA@YAHOO.COM,9171998149,Bangalore ,30-05-2024,Printer,Office,-2,9235.9,15%,upi,Shipped
+1002,Revathi Pillai,revathi.pillai1@gmail.com,9775142306,KOLKATA,2024-07-06,Speaker,Accessories,1,4476.97,15%,UPI,shipped
+1003,Meena Devi,meena.devi@outlook.com,NULL,MUMBAI,Oct 08 2024,Printer,Office,1,8746.12,-,DEBIT CARD,delivered
+1004,Prakash Gupta,prakash.gupta1@gmail.com,99811-62165,CHENNAI,16/08/2024,Laptop,Electronics,2,50190.78,,NULL,shipped
+1005,Priya Patel,priya.patel@hotmail.com,9016490711,  Chennai ,26-May-24,  Keyboard ,Accessories,1,1578.92,10%,NET BANKING,Pending
+1006,Anita Verma,anita.verma@@yahoo.com,9964281173,Bangalore,23/11/2024,Tablet,Electronics,1,"23,958.67",0%,CASH ON DELIVERY,Pending
+1007,Arun Devi,,09578025123,Chennai,17/03/2024,Mouse,Accessories,1,742/-,5,credit card,Delivered
+1008,Suresh Babu,suresh.babu23@gmail.com,95050 21295,KOLKATA,19.12.2024,Keyboard,Accessories,1,Rs. 1534,15,UPI,returned
+1009,REVATHI KRISHNAN,revathi.krishnan@hotmail.com,92240 36414,  Chennai ,10.04.2025,  Router ,Office,2,2673.54,0,UPI,NULL
+1010,Nandini Kumar,nandini.kumar23@yahoo.com,9219935215,Kochi,13-Jan-25,Laptop,Electronics,1,"51,101.20",10,DEBIT CARD,  Shipped 
+1011,Nandini Iyer,nandini.iyer@gmail.com,9561385815,  Chennai ,2024-08-07,Monitor,Electronics,2,11284.22,10,CreditCard,Returned
+1012,Nandini Roy,nandini.roy@hotmail.com,+91-9760359558,Kochi,2024-11-26,Mouse,Accessories,3,845.25,0%,Debit Card,Delivered
+1013,Sneha Rao,sneha.rao23@gmail.com,9505729619,  Bangalore ,29/09/2024,Mouse,Accessories,2,Rs. 807,0,upi,Delivered
+1014,Ravi Das,ravi.das@gmail.com,92596-18773,  Chennai ,Jan 01 2025,Monitor,Electronics,1,12967.15,0,Upi,Delivered
+1015,ROHIT ROY,rohit.roy@outlook.com,9436698180,  Bangalore ,11/02/2025,Keyboard,Accessories,2,1577.03,5,Credit Card,  Delivered 
+1016,Revathi Gupta,revathi.gupta@gmail.com,96934 63553,Bangalore,2025-01-19,Speaker,Accessories,3,4072.94,20,U.P.I,Delivered
+1017,-,rohit.iyer23@gmail.com,9993465063,  Hyderabad ,26/02/2025,Headphones,Accessories,1,2438.86,0,Debit Card,Delivered
+1018,Sneha Reddy,sneha.reddy@outlook.com,nan,CHENNAI,Apr 12 2025,mouse,Accessories,1,₹735,10,cash on delivery,pending
+1019,AJAY KRISHNAN,ajay.krishnan@hotmail.com,97510-66331,Delhi,Apr 22 2024,Router,Office,2,2793.45,0,Credit Card,Shipped
+1020,Revathi Gupta,revathi.gupta@hotmail.com,+91-9056440212,Pune,2025-04-16,Headphones,Accessories,1,2294.61,0%,U.P.I,DELIVERED
+1021,Anita Roy,anita.roy@hotmail.com,9985526432,Bangalore,2024-01-04,Headphones,Accessories,1,2728.84,20%,Credit Card,Pending
+1022,Swathi Raj,swathi.raj@gmail.com,9700200756,Mumbai,2025-04-24,Mouse,Accessories,2,829.60,20,nan,Shipped
+1023,karthik babu,karthik.babu23@gmail.com,9198550171,  Chennai ,2024/01/18,  Tablet ,Electronics,1,22303.67,15,,DELIVERED
+1024,Suresh Patel,suresh.patel@yahoo.com,+91-9956393760,Delhi,15-Oct-24,Mouse,Accessories,5,755.92,20,U.P.I,Delivered
+1025,Swathi Sharma,SWATHI.SHARMA23@HOTMAIL.COM,9352199928,  Kochi ,2025/05/14,Laptop,Electronics,1,55943.63,nan,Cash on Delivery,nan
+1026,Farah Iyer,farah.iyer23@gmail.com,99366-17056,bangalore,16-04-2025,tablet,Electronics,1,"20,467.86",-10,cash on delivery,delivered
+1027,Harish Pillai,HARISH.PILLAI@HOTMAIL.COM,+91-9536167781,Delhi,2024-07-10,Webcam,Accessories,1,Rs. 3397,0,credit card,Returned
+1028,Nandini Roy,nandini.roy@hotmail.com,+91-9760359558,Kochi,2024-11-26,Mouse,Accessories,3,845.25,0%,Debit Card,Delivered
+1029,Sneha Reddy,sneha.reddy@@outlook.com,941398196,Chennai,05-07-2024,Keyboard,accessories,3,1547.59,10%,Credit Card,delivered
+1030,Arun Verma,arun.verma@hotmail.com,94483240,Hyderabad,2024-07-10,Mouse,Accessories,1,748.63,5,CreditCard,Cancelled
+1031,Priya Iyer,priya.iyer23@outlook.com,9556617694,DELHI,2024-09-03,Router,Office,2,2746.24,0,Debit Card,delivered
+1032,Gokul Devi,gokul.devi23@hotmail.com,94214-96963,  Mumbai ,2024-07-28,  Printer ,Office,1,"8,096.63",20,gpay/upi,Returned
+1033,Swathi Menon,swathi.menon23@yahoo.com,9955933280,Kochi,2024-10-09,Tablet,Electronics,2,20468.12,5,Credit Card,Delivered
+1034,Sneha Singh,sneha.singh1@yahoo.com,9987012365,Bangalore,01.01.2025,Laptop,Electronics,2,50366.5,0,UPI,Delivered
+1035,Nandini Patel,nandini.patel@gmail.com,91336295,Pune,2024-06-01,  Mouse ,Accessories,2,766.82,-,Debit Card,Delivered
+1036,Revathi Sharma,REVATHI.SHARMA1@GMAIL.COM,96117 57453,kolkata,2024-04-02,Keyboard,Accessories,2,1367.7,10%,UPI,delivered
+1037,Divya  Ali,nan,9944701088,mumbai,2025-05-21,Mouse,accessories,1,Rs. 748,10,Upi,Shipped
+1038,Divya Patel,divya.patel@gmail.com,97415720,  Kochi ,2024-09-22,  Monitor ,Electronics,1,11599.23,10,UPI,Delivered
+1039,Revathi  Devi,-,nan,chennai,2024/01/24,Tablet,Electronics,1,22391.13,5,Credit Card,delivered
+1040,Revathi  Krishnan,revathi.krishnan@hotmail.com,9224036414,chennai,12-Nov-24,Keyboard,Accessories,2,1363.7,0%,UPI,Delivered
+1041,Ayesha Rao,ayesha.rao1@yahoo.com,99527137,  Chennai ,02/02/2025,Headphones,Accessories,2,2690/-,5%,NET BANKING,Pending
+1042,Vijay Roy,vijay.roy23@yahoo.com,9692430751,HYDERABAD,28-Feb-25,Headphones,Accessories,2,2403.7,15,CreditCard,Pending
+1043,Naveen Iyer,naveen.iyer@yahoo.com,9986249692,  Bangalore ,2025-01-12,Headphones,Accessories,2,2295.11,5,Upi,Delivered
+1044,nan,vijay.reddy@hotmail.com,9129541338,  Mumbai ,2024-06-16,Mouse,Accessories,1,875.9,5,CASH ON DELIVERY,SHIPPED
+1045,HARISH RAO,harish.rao1@yahoo,9269807126,Delhi,05-Dec-24,Speaker,Accessories,1,Rs. 4885,10,NET BANKING,Delivered
+1046,Divya  Roy,divya.roy@outlook.com,95896 41182,  Delhi ,12.03.2025,Router,Office,1,2686.52,0,UPI,None
+1047,Lakshmi Iyer,lakshmi.iyer@gmail.com,9716718,Bangalore ,2024-06-16,Headphones,Accessories,1,2433.65,15%,Cash on Delivery,Shipped
+1048,Ravi Menon,ravi.menon1@gmail.com,9846198988,Chennai,2024-02-17,Printer,  Office ,1,"9,132.45",15%,Cash on Delivery,Shipped
+1049,Divya Verma,divya.verma@hotmail.com,+91-9328168585,Bangalore,2024/12/14,Keyboard,Accessories,4,Rs. 1492,0%,DEBIT CARD,  Delivered 
+1050,Gokul Sharma,gokul.sharma1@hotmail.com,9805192954,Madurai,2025-02-19,Mouse,ACCESSORIES,1,796.92,15%,Debit Card,Shipped
+1051,Rohit Devi,rohit.devi1@hotmail.com,+91-9367650180,Chennai,2024-10-24,Keyboard,Accessories,3,"₹1,365",0,UPI,Delivered
+1052,Nisha Rao,nisha.rao@hotmail.com,9639300837,Chennai,08-May-24,Printer,Office,3,9999999,15%,credit card,Pending
+1053,  Naveen Iyer ,NAVEEN.IYER@YAHOO.COM,+91-9986249692,Bangalore,2024/09/13,Router,Office,2,2678.18,10%,Net Banking,Delivered
+1054,Harish Raj,HARISH.RAJ1@YAHOO.COM,95039 69410,KOCHI,2025-04-29,Monitor,Electronics,1,13159.93,10,Credit Card,delivered
+1055,Anita Verma,anita.verma@yahoo.com,9964281173,BANGALORE,2024-10-19,Monitor,Electronics,1,12243.73,5,Debit Card,delivered
+1056,Ajay Nair,ajay.nair23@hotmail.com,9000456372,chennai,2024/10/11,Headphones,Accessories,3,2408.49,0,cash on delivery,Delivered
+1057,Rohit Roy,rohit.roy@outlook.com,94366 98180,Bangalore,30/09/2024,  Laptop ,Electronics,2,53657/-,10,Cash on Delivery,Delivered
+1058,Karthik Reddy,karthik.reddy@gmail.com,95863-68372,Chennai,29.04.2024,Printer,Office,1,"₹8,558",0,UPI,Delivered
+1059,revathi gupta,revathi.gupta@hotmail.com,09056440212,Pune,2024-04-25,Mouse,Accessories,2,N/A,0,Cash on Delivery,Shipped
+1060,Meena Gupta,meena.gupta1@yahoo.com,9669540043,Chennai,21-May-25,Mouse,Accessories,1,845.88,0%,UPI,Delivered
+1061,Ajay Verma,ajay.verma1@outlook.com,9261367723,Chennai,2024-07-03,TABLET,Electronics,1,"21,715.76",0,Debit Card,delivered
+1062,  Arun Sharma ,arun.sharma23@yahoo.com,9752995718,CHENNAI,2025/01/10,Mouse,Accessories,1,726.82,0,Credit Card,Delivered
+1063,Gokul Patel,gokul.patel@yahoo.com,9720138926,Bangalore,2024-08-28,Printer,Office,4,7946.79,0,CASH ON DELIVERY,Shipped
+1064,Revathi Raj,revathi.raj@outlook.com,9790534133,  Madurai ,11/05/2024,Keyboard,Accessories,1,"1,592.07",0,Upi,Delivered
+1065,FARAH ANAND,farah.anand23@yahoo.com,9503635642,Chennai,15-Jun-24,Mouse,Accessories,1,871.19,10%,Credit Card,Pending
+1066,Anita Sharma,anita.sharma@gmail.com,9896605353,HYDERABAD,2024/05/06,Mouse,Accessories,1,757.59,15,upi,delivered
+1067,GOKUL GUPTA,gokul.gupta1@yahoo.com,96775 59768,MUMBAI,17/02/2025,Mouse,Accessories,1,782.97,5,UPI,Shipped
+1068,Imran Menon,imran.menon@yahoo.com,9280528735,Delhi,2025-03-16,Webcam,Accessories,one,3097.94,0,Credit Card,Delivered
+1069,Lakshmi Ali,lakshmi.ali23@outlook.com,9114313744,Pune,22-Feb-25,Monitor ,ELECTRONICS,1,"12,896.65",10%,DebitCard,Delivered
+1070,None,revathi.pillai1@gmail.com,97751 42306,Kolkata,2025-01-21,Speaker,Accessories,2,4385.66,10,UPI,delivered
+1071,VIJAY ROY,None,09957318127,Madurai,13/08/2024,Speaker,Accessories,one,4548.34,0,Net Banking,delivered
+1072,KAVYA IYER,kavya.iyer1@yahoo.com,9466589120,Pune,2024/11/04,Printer,Office,2,"7,952.72",5,debit card,Cancelled
+1073,Vijay Anand,-,9087337530,hyderabad,04-03-2025,Keyboard,Accessories,5,-,10,CASH ON DELIVERY,Delivered
+1074,Arun Babu,arun.babu@hotmail.com,9652962561,NULL,28-10-2024,Monitor,Electronics,1,Rs. 12238,-,Debit Card,Delivered
+1075,Ravi Raj ,ravi.raj23@outlook.com,9106346502,Hyderabad,2024/03/07,Speaker,Accessories,1,4493.54,,UPI,Shipped
+1076,Manoj Nair,manoj.nair23@gmail.com,99325-95710,Hyderabad,2024/01/12,Speaker,Accessories,1,4761.64,5,Debit Card,Delivered
+1077,Divya Patel,divya.patel@gmail.com,97415-72022,Kochi,02-02-2025,Mouse,Accessories,2,844.75,15,DebitCard,Delivered
+1078,Suresh Ali,suresh.ali23@yahoo.com,94238 89068,hyderabad,14/07/2024,Webcam,Accessories,1,3013.92,10%,nan,Delivered 
+1079,  Nandini Patel ,nandini.patel@gmail.com,9811506454,CHENNAI,15.01.2024,Webcam,Accessories,2,3018.33,0,UPI,Delivered
+1080,  Revathi Anand ,revathi.anand1@yahoo.com,09941983041,DELHI,Feb 08 2025,Tablet,  Electronics ,2,23077.47,10,debit card,Returned
+1081,nan,anita.sharma@outlook.com,09123411206,Mumbai ,04-Jun-24,Mouse,Accessories,2,Rs. 766,0,CreditCard,Cancelled
+1082,KARTHIK ANAND,karthik.anand@outlook.com,99443-11446,Bangalore,16-Aug-24,Keyboard,Accessories,1,Rs. 1565,10,DebitCard,Delivered
+1083,Nandini Sharma,NULL,9983880306,Delhi,24.07.2024,Printer,office,2,"7,913.12",10,Credit Card,  Delivered 
+1084,Ravi Raj,ravi.raj23@outlook.com,9106346502,Hyderabad,14/02/2025,Monitor,ELECTRONICS,1,11228.69,0,UPI,Delivered
+1085,Prakash Patel,prakash.patel@outlook.com,93376-97327,bangalore,15.07.2024,Monitor,electronics,1,11341.19,10,credit card,RETURNED
+1086,  Revathi Krishnan ,revathi.krishnan@hotmail.com,92240 36414,Chennai,02-02-2024,,electronics,1,12077.98,10,Debit Card,Delivered 
+1087,  Nandini Patel ,NANDINI.PATEL@GMAIL.COM,981150645,Chennai,2024/05/14,Speaker,ACCESSORIES,1,4075/-,15%,CASH ON DELIVERY,Delivered
+1088,Naveen Singh,naveen.singh23@gmail.com,9722023713,Bangalore,Oct 08 2024,Mouse,Accessories,1,844.8,10%,Credit Card,Delivered
+1089,Kavya Iyer,kavya.iyer1@yahoo.com,9466589120,Pune,2024-12-05,Monitor,Electronics,1,11866.38,0,Debit Card,Delivered
+1090,Divya Roy,divya.roy@outlook.com,+91-9589641182,delhi,07/03/2024,Printer,Office,3,"₹9,296",-,UPI,Cancelled
+1091,Revathi Devi ,revathi.devi@hotmail.com,9709592038,Chennai,2024-10-10,Laptop,Electronics,2,54646.98,10,Credit Card,Delivered
+1092,swathi pillai,swathi.pillai1@hotmail.com,9329247563,Mumbai,2024-04-30,Mouse,Accessories,1,779.73,0,UPI,Delivered
+1093,SWATHI MENON,swathi.menon@yahoo.com,9955076204,Kolkata,31/05/2025,Headphones,Accessories ,1,"2,742.16",0%,NULL,cancelled
+1094,Ayesha Krishnan,ayesha.krishnan@yahoo.com,9752764464,MUMBAI,2024-02-14,Router,Office,4,3006.09,nan,NET BANKING,DELIVERED
+1095,Swathi Nair,swathi.nair@outlook.com,96577-44287,Chennai,2024-12-02,Headphones,Accessories,1,"2,385.37",10,UPI,Returned
+1096,Karthik Babu,karthik.babu23@@gmail.com,91985 50171,  Chennai ,2025-05-29,Keyboard,Accessories,1,1492.17,10%,N/A,CANCELLED
+1097,Nan,NULL,9822114772,DELHI,2024-10-17,Mouse,Accessories,3,830.17,5%,Net Banking,cancelled
+1098,AJAY GUPTA,ajay.gupta@hotmail.com,9287095799,Chennai,30-Jul-24,Monitor,Electronics,1,12791.01,15,UPI,Shipped
+1099,HARISH PATEL,harish.patel@hotmail.com,92621837,PUNE,03-May-24,  Headphones ,Accessories,None,,0,Debit Card,  Delivered 
+1100,Prakash Gupta,prakash.gupta@hotmail.com,9573708281,Chennai,28.06.2024,Keyboard,Accessories,1,1484.6,N/A,CASH ON DELIVERY,DELIVERED
+1101,MANOJ DAS,MANOJ.DAS@HOTMAIL.COM,99126 04378,Hyderabad,2024-10-07,Monitor,Electronics,1,12858.66,10,Cash on Delivery,Returned
+1102,Anita Verma,anita.verma@yahoo.com,9964281173,Bangalore,2025-06-11,Tablet,Electronics,99,21297.43,0,None,  Delivered 
+1103,Swathi  Nair,swathi.nair@outlook.com,09657744287,Chennai,Jun 07 2025,Headphones,  Accessories ,5,2271.9,0,Debit Card,Pending
+1104,Gokul Gupta,gokul.gupta23@outlook.com,9640269417,Mumbai,Mar 01 2024,Laptop,Electronics,1,57969.4,10,Debit Card,Delivered
+1105,Harish Pillai,harish.pillai@hotmail.com,95361-67781,Delhi,20/08/2024,Mouse,Accessories,3,867.06,5,Credit Card,returned
+1106,Farah Menon,farah.menon23@outlook.com,N/A,  Mumbai ,21-Sep-24,Mouse,  Accessories ,1,841.13,0,Cash on Delivery,Shipped
+1107,Imran Ali,imran.alioutlook.com,09697631721,Mumbai,14-10-2024,Tablet,Electronics,1,20423.9,0,Cash on Delivery,  Delivered 
+1108,Vijay Nair,vijay.nair@gmail.com,91330-77447,Kochi,2024-03-10,Tablet,Electronics,1,20611.7,10,UPI,Delivered
+1109,Deepa Iyer,DEEPA.IYER23@GMAIL.COM,91708-00391,None,2024/03/06,Tablet,Electronics,1,"21,489.97",20,DebitCard,Delivered
+1110,NULL,imran.ali@outlook.com,+91-9697631721,Mumbai,Nov 02 2024,Keyboard,Accessories ,1,1523.52,20,Credit Card,  Delivered 
+1111,  Ayesha Rao ,ayesha.rao1@yahoo.con,9952713783,CHENNAI,Nov 14 2024,Headphones,Accessories,1,"₹2,730",10,U.P.I,Delivered
+1112,Karthik Babu,karthik.babu23@@gmail.com,91985 50171,  Chennai ,2025-05-29,Keyboard,Accessories,1,1492.17,10%,N/A,CANCELLED
+1113,,anita.singhyahoo.com,+91-9840342502,Delhi,2024/11/20,Headphones,Accessories,5,-,10,Cash on Delivery,CANCELLED
+1114,Imran Menon,IMRAN.MENON@YAHOO.COM,9280528735,Delhi,2024-10-07,Laptop,Electronics,1,52355/-,5,UPI,Returned
+1115,ravi sharma,None,+91-9523467413,Delhi,23-May-24,Printer,Office,2,Rs. 9155,0%,U.P.I,delivered
+1116,Deepa Das,deepa.das@yahoo.com,982729149,mumbai,29.07.2024,Keyboard,Accessories,N/A,Rs. 1638,0,UPI,Cancelled
+1117,Ayesha Gupta,ayesha.guptayahoo.com,97207-55455,Bangalore,18/03/2025,KEYBOARD,Accessories,3,N/A,0,Cash on Delivery,Delivered
+1118,AYESHA GUPTA,AYESHA.GUPTA1@HOTMAIL.COM,-,  Chennai ,25-03-2024,Laptop,Electronics,2,54723.59,5,Cash on Delivery,Shipped
+1119,Revathi Anand,REVATHI.ANAND1@YAHOO.COM,9941983041,Delhi,13/06/2024,Headphones,Accessories,2,NULL,10%,CashonDelivery,Delivered
+1120,Suresh Devi,nan,9523711309,Delhi,2024-02-24,Mouse,ACCESSORIES,1,769.62,0,Debit Card,  Delivered 
+1121,Kavya Roy,kavya.roy1@gmail.com,9636309816,Hyderabad,nan,Speaker,Accessories,3,4570.07,0,Debit Card,Delivered
+1122,divya patel,divya.patel@gmail.com,+91-9631800975,Chennai,26.08.2024,Keyboard,Accessories,1,1470.96,15,UPI,Delivered
+1123,Harish  Patel,HARISH.PATEL1@GMAIL.COM,nan,Pune,29-Mar-24,Keyboard,Accessories,1,1384.88,0,gpay/upi,Returned
+1124,Priya Patel,priya.patel@yahoo.com,95802-80444,Madurai,2025-02-26,Tablet,Electronics,1,23464.71,10,debit card,Delivered
+1125,Nisha  Ali,nisha.ali@outlook.com,9930663561,Bangalore,2025-01-17,Mouse,Accessories,-2,766.43,0%,Debit Card,Shipped
+1126,Naveen Gupta,naveen.guptahotmail.com,93829 48470,madurai,04/12/2024,Router,Office,-,2906.06,None,Net Banking,Pending
+1127,farah anand,farah.anand@outlook.com,96416 98766,Madurai,2025-06-15,Tablet,Electronics,1,Rs. 22501,10%,UPI,DELIVERED
+1128,Ayesha Krishnan,ayesha.krishnan@yahoo.com,97527-64464,Mumbai,2024-10-23,Router,OFFICE,5,2830.89,0%,CreditCard,Delivered
+1129,Divya Verma,DIVYA.VERMA@HOTMAIL.COM,9328168585,Bangalore,15-02-2024,Mouse,Accessories,5,776.34,5%,CreditCard,  Delivered 
+1130,Manoj Nair,manoj.nair23@gmail.com,99325 95710,HYDERABAD,21.04.2024,Tablet,Electronics,1,21196.21,,cash on delivery,Delivered
+1131,  Swathi Sharma ,swathi.sharma23@hotmail.com,9352199928,Kochi,2024/11/23,Tablet,electronics,1,23177.47,NULL,Cash on Delivery,  Delivered 
+1132,Karthik Gupta,karthik.gupta1@gmail.com,9963838722,Mumbai ,2024-04-18,Laptop,Electronics,1,Rs. 51298,10%,Credit Card,Shipped
+1133,Imran Roy,IMRAN.ROY23@OUTLOOK.COM,9005112772,  Chennai ,2024-09-21,Printer,Office,1,7661.83,20,Cash on Delivery,Shipped
+1134,HARISH PILLAI,harish.pillai@hotmail.com,95361677,None,2024-02-11,Monitor,Electronics,1,12528.02,15%,,Delivered
+1135,Deepa Iyer,DEEPA.IYER23@GMAIL.COM,91708-00391,None,2024/03/06,Tablet,Electronics,1,"21,489.97",20,DebitCard,Delivered
+1136,Nandini Menon,NANDINI.MENON1@YAHOO.COM,9601841386,Kochi,07/08/2024,Headphones,Accessories,1,2687.93,N/A,Credit Card,Delivered
+1137,Ayesha Iyer,AYESHA.IYER23@OUTLOOK.COM,9387572470,Chennai,2024/01/23,  Webcam ,Accessories,1,3234.88,0,,Delivered
+1138,  Arun Krishnan ,arun.krishnan@gmail.com,9336986730,Chennai,26.11.2024,  Router ,Office,2,2617.05,5,credit card,Pending
+1139,GOKUL NAIR,gokul.nair1@yahoo.com,+91-9228022758,NULL,2024/03/17,Speaker,Accessories,2,4716.64,0,Cash on Delivery,Delivered 
+1140,Dinesh Reddy,dinesh.reddy@hotmail.com,95533 58029,CHENNAI,25/05/2025,Headphones,Accessories,1,2472.19,5,UPI,shipped
+1141,Karthik Reddy,karthik.reddy@gmail.com,None,Chennai ,2024-02-15,Router,Office,1,2993.16,15,Debit Card,Delivered
+1142,Pooja Das,pooja.das1@hotmail.com,+91-9974641038,Bangalore,May 09 2024,Printer,Office,1,Rs. 8563,0%,UPI,delivered
+1143,Farah Babu,farah.babu@yahoo.com,-,CHENNAI,12/11/2024,KEYBOARD,accessories,2,"1,421.90",5,upi,Cancelled
+1144,Ravi Raj,ravi.raj23@outlook.com,9106346502,Hyderabad,2024-05-15,Monitor,Electronics,1,12344.69,0,cash on delivery,Delivered 
+1145,Karthik Rao,karthik.rao@outlook.com,None,DELHI,Feb 03 2024,Keyboard,Accessories,4,1645.48,10%,Debit Card,  Delivered 
+1146,Vijay Verma,vijay.verma@gmail.com,9163367654,  Mumbai ,2024-04-01,Headphones,Accessories,,2626.63,N/A,NULL,Delivered
+1147,Suresh Verma,SURESH.VERMA@GMAIL.COM,9565720351,Delhi,2024-10-08,Printer,Office,None,Rs. 8348,10,debit card,Shipped 
+1148,Imran Rao,imran.rao1@yahoo.com,+91-9190156218,Chennai,25/04/2024,Monitor,Electronics,1,11915.68,0,upi,  Shipped 
+1149,Revathi Pillai,REVATHI.PILLAI1@GMAIL.COM,9775142306,  Kolkata ,2024-11-21,KEYBOARD,Accessories,5,1558.12,0,U.P.I,Delivered
+1150,Harish Pillai,harish.pillai@hotmail.com,9536167781,Delhi,2025-04-16,Mouse,Accessories,1,726.38,,Cash on Delivery,Shipped
+1151,Suresh Reddy,suresh.reddy1@gmail.com,9402525247,Chennai,16-Feb-25,Tablet,N/A,1,Rs. 21895,5,upi,DELIVERED
+1152,  Nandini Patel ,nandini.patel@gmail.com,+91-9133629586,Pune,2025-02-04,Laptop,Electronics,1,Rs. 59608,0,UPI,Delivered
+1153,Ravi  Sharma,ravi.sharma@hotmail.com,9063138122,Madurai,2024-11-02,Speaker,Accessories,1,4863.75,0,Debit Card,Delivered
+1154,  Farah Babu ,farah.babu@hotmail.com,9771444405,Hyderabad,16-Dec-24,Webcam,Accessories,1,3034.94,-10,Upi,SHIPPED
+1155,Swathi Anand,swathi.anand23@hotmail.com,+91-9045424956,Pune,22-Apr-25,  Mouse ,Accessories,4,822.2,10,DEBIT CARD,Shipped
+1156,  Prakash Gupta ,prakash.gupta@gmail.com,None,  Kochi ,2024-10-19,Keyboard,Accessories,1,Rs. 1460,5,net banking,Shipped
+1157,Lakshmi Iyer,LAKSHMI.IYER1@GMAIL.COM,94075 25649,  Chennai ,01/05/2024,speaker,Accessories,2,Rs. 4110,nan,UPI,Delivered
+1158,Revathi Sharma,revathi.sharma1@gmail.com,09611757453,Kolkata,07-Apr-25,Monitor,Electronics,1,Rs. 11399,0,CASH ON DELIVERY,Delivered
+1159,DIVYA ALI,divya.ali@gmail.com,None,Mumbai,02-Jun-24,Speaker,Accessories,2,4895.95,0,Net Banking,  Delivered 
+1160,Suresh Verma,suresh.verma1@hotmail.com,09757809646,Bangalore,27.06.2025,Keyboard,Accessories,3,1649.78,0%,upi,  Shipped 
+1161,Priya Patel,priya.patel@yahoo.com,9580280444,  Madurai ,2024-05-15,Webcam,Accessories,1,2901.81,5%,gpay/upi,Delivered
+1162,Ajay Menon,ajay.menon1@gmail.com,93821-44229,Bangalore,2024-07-14,  Keyboard ,Accessories,1,1358.04,5,CASH ON DELIVERY,DELIVERED
+1163,Prakash Gupta,prakash.gupta1@outlook.com,9743241187,Chennai,N/A,KEYBOARD,Accessories,3,1381.76,0,UPI,Cancelled
+1164,IMRAN ALI,imran.ali@outlook.com,9386329645,  Hyderabad ,09.06.2024,Monitor,Electronics,1,12845.66,10,gpay/upi,Delivered
+1165,  Sneha Rao ,sneha.rao23@gmail.com,9505729619,Bangalore,2025-06-18,Webcam,Accessories,3,3498.14,5,UPI,SHIPPED
+1166,Vijay Kumar,nan,9044249231,Kochi,2024-02-10,Keyboard,Accessories,1,Rs. 1387,5,Debit Card,Delivered
+1167,Ajay Krishnan,ajay.krishnan@hotmail.com,97510-66331,DELHI,Apr 22 2024,Router,Office,2,2793.45,0,Credit Card,shipped
+1168,PRAKASH IYER,prakash.iyer1@yahoo.com,+91-9426295735,Bangalore,08.05.2024,Mouse,Accessories,5,832.44,0,CREDIT CARD,Cancelled
+1169,Ayesha Roy,ayesha.roy1@gmail.com,9977718659,Delhi,21-Jan-25,Tablet,Electronics,1,"23,355.17",10,Credit Card,Delivered
+1170,gokul sharma,NULL,9805192954,Madurai,2024-03-23,Laptop,Electronics,1,59585.71,0%,credit card,  Delivered 
+1171,Nandini Patel,nandini.patel23@yahoo.com,99236154,Bangalore,28-May-24,Speaker,Accessories,1,"4,434.71",10,Net Banking,DELIVERED
+1172,Swathi Gupta,swathi.gupta23@gmail.com,92165 37265,  Delhi ,2025-03-19,Tablet,Electronics,1,24022.01,0,debit card,Delivered
+1173,Arun Sharma,ARUN.SHARMA23@YAHOO.COM,97529 95718,chennai,2025-02-02,Router,Office,1,2856.75,10,CASH ON DELIVERY,Cancelled
+1174,AYESHA RAO,ayesha.rao1@yahoo.com,99527-13783,Chennai,2024/09/12,Router,  Office ,2,2840.47,N/A,-,Delivered
+1175,  Sanjay Nair ,sanjay.nair@hotmail.com,nan,Delhi,02/11/2024,laptop,Electronics,1,"57,919.59",5,UPI,Delivered
+1176,Sneha Devi,SNEHA.DEVI23@GMAIL.COM,99075 45979,Hyderabad,24/03/2025,Mouse,Accessories,2,815.75,0,CreditCard,Pending
+1177,  Anita Sharma ,anita.sharma@gmail.com,98966 05353,Hyderabad,2025-05-26,Webcam,  Accessories ,1,Rs. 3140,5,CREDIT CARD,Delivered
+1178,DIVYA PILLAI,nan,9199954139,  Kochi ,nan,Tablet,Electronics,1,21050.43,0%,UPI,Delivered
+1179,Ajay Menon,ajay.menon1@gmail.com,93821-44229,Bangalore,2025-01-19,Tablet,None,1,21422.82,0,UPI,Shipped
+1180,pooja nair,pooja.nair23@outlook.com,9438604233,KOCHI,2024-08-15,Mouse,Accessories,1,800.41,5,Upi,  Shipped 
+1181,revathi gupta,revathi.gupta@hotmail.com,90564-40212,Pune,2024-04-06,Router,Office,1,2912.82,0,debit card,Delivered
+1182,Arun Sharma,ARUN.SHARMA1@HOTMAIL.COM,9688872864,Mumbai,21/03/2024,Monitor,Electronics,1,12916.89,0,upi,Delivered
+1183,dinesh gupta,dinesh.gupta1@yahoo.com,9373078324,Mumbai,Jun 14 2024,Keyboard,Accessories,2,"₹1,484",5%,CreditCard,Delivered
+1184,Ravi Menon,ravi.menon1@gmail.com,9846198988,Chennai,2024-02-17,Printer,  Office ,1,"9,132.45",15%,Cash on Delivery,Shipped
+1185,Ajay Singh,ajay.singh23@hotmail.com,98913 53422,chennai,11-10-2024,Laptop,Electronics,1,"57,540.83",N/A,upi,Delivered 
+1186,RAVI DAS,ravi.das@hotmail.com,9275575686,DELHI,2024-12-14,Keyboard,Accessories,one,1516.08,5,Cash on Delivery,pending
+1187,Revathi Pillai,revathi.pillai1@gmail.com,9775142306,Kolkata,2025-05-17,Speaker,Accessories,-2,4701.9,0%,gpay/upi,Cancelled
+1188,Ayesha Rao,ayesha.rao1@yahoo.com,9083451996,pune,17-07-2024,Printer,Office,2,9999999,0,NET BANKING,Delivered
+1189,Imran  Rao,imran.rao1@yahoo.com,9190156218,NULL,2025-06-15,Speaker,Accessories,1,4684.26,15,gpay/upi,
+1190,Ayesha Krishnan,ayesha.krishnan@yahoo.com,9752764464,Mumbai,07.11.2024,Mouse,Accessories ,2,766.36,10,Credit Card,Delivered
+1191,Revathi Devi,revathi.devi@hotmail.com,9709592038,-,Jan 18 2024,Keyboard,  Accessories ,N/A,"₹1,379",5,UPI,CANCELLED
+1192,Ravi Raj,ravi.raj23@outlook.com,9106346502,Hyderabad,2025-06-16,Mouse,Accessories,2,862.21,5%,UPI,Shipped
+1193,  Harish Krishnan ,harish.krishnan23@hotmail.com,9106962395,Chennai,23/02/2025,Monitor,NULL,2,12463.38,5%,UPI,Delivered
+1194,Vijay Kumar,vijay.kumar23@hotmail.com,90442 49231,  Kochi ,2024-08-12,Mouse,Accessories,1,728.74,5,CashonDelivery,Delivered
+1195,Prakash Iyer ,prakash.iyer1@yahoo.com,9426295735,Bangalore,16/01/2025,Mouse,Accessories,2,821.05,N/A,CREDIT CARD,Pending
+1196,Ravi Devi,ravi.devi1@gmail.com,9549030016,Delhi,2025-02-21,Mouse ,Accessories,3,₹814,None,Cash on Delivery,Delivered
+1197,Naveen Singh,naveen.singh23@gmail.com,9722023713,Bangalore,2024-12-09,Headphones,Accessories,1,2431.35,10%,Debit Card,  Delivered 
+1198,vijay verma,VIJAY.VERMA@GMAIL.COM,9163367654,  Mumbai ,Apr 29 2025,Speaker,Accessories,1,"₹4,769",0,Net Banking,Delivered
+1199,  Swathi Sharma ,swathi.sharma23@hotmail.com,93521 99928,  Kochi ,2025-02-03,Mouse,Accessories,-1,782.43,20,NetBanking,Delivered
+1200,Imran Roy,imran.roy@outlook.com,9754008958,Delhi,23-Apr-24,Router,  Office ,1,2647.19,5%,UPI,Delivered
+1201,  Sneha Singh ,sneha.singh@gmail.com,09648403467,Chennai,2025-02-04,Router,Office,1,"2,632.36",10%,Net Banking,Delivered
+1202,  Naveen Devi ,naveen.devi1@outlook.com,91836 58012,Bangalore,2024-04-08,Laptop,Electronics,1,55548.12,0,DebitCard,cancelled
+1203,  Prakash Rao ,prakash.rao1@yahoo.com,9452312854,Chennai,2024-02-19,Keyboard,Accessories,3,1515.46,10,Net Banking,Delivered
+1204,Rohit Iyer,-,99182-87122,Bangalore,2025-04-23,Webcam,Accessories,2,2912.37,5,debit card,Delivered
+1205,IMRAN ALI,IMRAN.ALI@OUTLOOK.COM,,Mumbai,04.02.2024,Keyboard,Accessories,1,None,5%,CreditCard,DELIVERED
+1206,Kavya Raj,KAVYA.RAJ23@OUTLOOK.COM,9860367491,Coimbatore,2024-05-31,Keyboard,Accessories,2,1528.33,10%,Credit Card,Cancelled
+1207,Dinesh Krishnan,nan,9744626770,Kolkata,2024-01-13,Monitor,Electronics,1,10826.86,0,upi,Delivered
+1208,ARUN PATEL,nan,9822753893,COIMBATORE,2024-10-21,Keyboard,Accessories,,1351.91,0,Net Banking,Delivered
+1209,nan,NULL,9822114772,Delhi,2024-10-17,Mouse,Accessories,3,830.17,5%,Net Banking,CANCELLED
+1210,arun krishnan,arun.krishnan@gmail.com,93369-86730,Chennai ,17.11.2024,Mouse,Accessories,3,830.33,0,U.P.I,Pending
+1211,prakash gupta,prakash.gupta@hotmail.com,95737 08281,Chennai,2024-12-26,Mouse,accessories,3,811.26,5%,CashonDelivery,Cancelled
+1212,Meena Devi,meena.devi@outlook.com,+91-9602367946,Chennai,2025-06-03,None,Accessories,2,757.3,20,net banking,Delivered
+1213,naveen sharma,naveen.sharma@hotmail.com,94990-65055,CHENNAI,31-May-24,MOUSE,Accessories,2,729.21,0%,None,Returned
+1214,Ayesha Krishnan,ayesha.krishnan23@hotmail.com,94977 57516,DELHI,2025-02-26,Webcam,Accessories,2,nan,5,Debit Card,delivered
+1215,Arun Sharma,arun.sharma1@hotmail.com,9688872864,MUMBAI,2025/05/11,Laptop,Electronics,2,Rs. 53098,10%,Credit Card,Shipped
+1216,Deepa Reddy,deepa.reddygmail.com,9677305817,  Mumbai ,16/12/2024,Monitor ,electronics,1,"₹11,368",10%,UPI,Delivered
+1217,Nisha Menon,nisha.menon@hotmail.com,9352547168,Mumbai,Oct 07 2024,Mouse,Accessories,4,758.35,15,Upi,Shipped
+1218,Vijay Nair,vijay.nair@gmail.com,+91-9133077447,kochi,2024-01-03,Speaker,Accessories,one,4779.08,5%,UPI,Pending
+1219,Swathi Raj,swathi.raj@gmail.com,97002-00756,Mumbai,2024-07-27,Tablet,electronics,1,"22,578.34",10,Credit Card,Delivered
+1220,Sneha Reddy,sneha.reddy@outlook.com,9413981961,chennai,2025-05-14,Headphones,Accessories,1,2433.98,15,U.P.I,Shipped
+1221,Prakash Gupta,prakash.gupta@hotmail.com,+91-9573708281,Chennai,21/06/2024,Headphones,Accessories,N/A,2307.32,0,Credit Card,Pending
+1222,Revathi Devi,-,9709592038,Chennai,,Keyboard,Accessories,1,1593.83,15,Cash on Delivery,pending
+1223,Farah Verma,farah.verma@outlook.com,09931406106,Chennai,23-Aug-24,Tablet,Electronics,1,23041.41,5,Upi,Pending
+1224,Ayesha Rao,ayesha.rao1@yahoo.com,9952713783,,03-03-2025,Mouse,Accessories,5,730.1,5,NetBanking,Shipped
+1225,Sneha Verma ,N/A,9765441579,Coimbatore,18/05/2024,Mouse,Accessories,1,Rs. 800,0,UPI,Cancelled
+1226,Sneha Verma,NULL,97654 41579,Coimbatore,02/02/2024,Webcam,Accessories,2,3173.18,0,Net Banking,Shipped
+1227,Divya Babu,divya.babu1@@yahoo.com,9335139441,Mumbai,2024-05-01,Mouse,Accessories,1,764/-,0,Credit Card,Delivered
+1228,Rohit Anand,rohit.anand23@gmail.com,95907-85490,  Mumbai ,2025-05-28,Router,Office,-2,2640.76,10,UPI,Shipped
+1229,Swathi Kumar,swathi.kumar@outlook.com,9352983840,Coimbatore,11/09/2024,Headphones,  Accessories ,1,2305.84,10%,upi,Delivered
+1230,Manoj Nair,NULL,9932595710,HYDERABAD,21.07.2024,Mouse,Accessories,1,788.95,0,Upi,Delivered
+1231,Harish Das,HARISH.DAS1@HOTMAIL.COM,9606243870,Hyderabad,Oct 17 2024,Tablet,Electronics,1,21338/-,0%,CreditCard,Delivered
+1232,  Swathi Anand ,swathi.anand23@hotmail.com,-,  Pune ,2025-03-09,Speaker,Accessories,1,4543.64,0,Cash on Delivery,Delivered
+1233,Arun Devi,,09578025123,Chennai,17/03/2024,Mouse,Accessories,1,742/-,5,credit card,Delivered
+1234,sneha roy,SNEHA.ROY1@OUTLOOK.COM,9969417822,Chennai,2024-01-07,Headphones,Accessories,1,2674.3,5,Cash on Delivery,Delivered
+1235,Sanjay Menon,sanjay.menon@outlook.com,9713359818,Coimbatore,28-07-2024,Headphones ,Accessories,1,2606.45,0,UPI,Delivered
+1236,Prakash Gupta,prakash.gupta1@gmail.com,9981162165,  Chennai ,2025-05-10,Printer,office,2,9106.83,15,UPI,  Shipped 
+1237,Anita Roy,NULL,9086134680,KOCHI,30/05/2025,Headphones,Accessories,1,Rs. 2420,10%,U.P.I,None
+1238,Imran Anand,IMRAN.ANAND1@HOTMAIL.COM,95655 99598,Bangalore,Oct 04 2024,Laptop,Electronics,2,57419.37,15,UPI,Delivered 
+1239,Nandini Gupta,nandini.gupta1@yahoo.com,99882 65135,Mumbai,2025-05-10,  Headphones ,accessories,2,2401.46,0,UPI,  Shipped 
+1240,imran singh,imran.singh23@gmail.com,96366-67686,Coimbatore,2024-01-14,Router,OFFICE,1,2563.4,0%,upi,Delivered
+1241,Prakash Patel,prakash.patel@outlook.com,-,Bangalore,27/07/2024,Printer,Office,1,7786.64,0,upi,  Delivered 
+1242,Imran Ali,imran.ali@outlook.com,9697631721,Mumbai,2024-12-19,keyboard,Accessories,1,1540.9,15,Cash on Delivery,delivered
+1243,Dinesh Nair,dinesh.nair1@yahoo.com,9268687035,  Chennai ,24-11-2024,Speaker,Accessories,1,4102/-,20%,Upi,Shipped
+1244,farah babu,farah.babu@yahoo.com,94524 74024,Chennai,11.03.2024,mouse,accessories,1,752.06,15%,UPI,shipped
+1245,Swathi Menon ,swathi.menon23@yahoo.com,99559-33280,KOCHI,12-Oct-24,Keyboard,NULL,1,1413.83,0,UPI,Delivered
+1246,Ravi Das,,9259618773,CHENNAI,04/05/2025,Headphones,Accessories,3,2409.76,0,N/A,delivered
+1247,divya roy,divya.roy@outlook.com,+91-9589641182,delhi,2024-10-30,Headphones,Accessories,2,2362.92,0,gpay/upi,Pending
+1248,  Nisha Devi ,NISHA.DEVI23@HOTMAIL.COM,954053584,Chennai,26-Feb-25,NULL,Accessories,1,"4,546.10",5,upi,delivered
+1249,Deepa Verma,deepa.verma@hotmail.com,9488803671,  Hyderabad ,21/10/2024,Speaker,Accessories,4,4727.16,15,-,Delivered
+1250,Sanjay Babu,SANJAY.BABU@OUTLOOK.COM,9335168815,Chennai,06/01/2024,speaker,Accessories,1,4670.1,5%,debit card,Delivered
+1251,,meena.devi@outlook.com,9734543270,Mumbai,2025/03/18,Monitor,Electronics,1,11643.32,0,upi,Pending
+1252,  Kavya Iyer ,kavya.iyer1@yahoo,94665 89120,Pune,2024/10/08,Keyboard,Accessories,3,1612.78,0,Cash on Delivery,DELIVERED
+1253,Naveen Sharma,naveen.sharma1@hotmail.com,91020 19733,Delhi,Jul 18 2024,Keyboard,Accessories,2,1371.3,0,upi,PENDING
+1254,Manoj Rao,manoj.rao@yahoo.com,9273526783,Kolkata,25.04.2024,Mouse,Accessories,3,728.95,5%,UPI,Shipped
+1255,Manoj Krishnan,manoj.krishnan@hotmail.com,93609-63794,chennai,2025-04-27,Webcam,Accessories,1,2895.5,0%,UPI,Shipped
+1256,Sanjay Reddy,sanjay.reddy@outlook.com,9417874851,Bangalore,2024-08-17,Mouse,Accessories,1,841.44,15%,Cash on Delivery,Delivered
+1257,Ajay Gupta,ajay.gupta@hotmail.com,9287095799,Chennai,30/09/2024,Mouse,Accessories,two,842.69,0,UPI,  Delivered 
+1258,Meena  Devi,meena.devi@outlook.com,9602367946,Chennai,Nov 23 2024,Speaker,accessories,1,"4,181.51",0,Debit Card,CANCELLED
+1259,Ravi Menon,ravi.menon1@gmail.com,9846198988,  Chennai ,13-04-2024,Mouse,-,1,861.78,0,UPI,pending
+1260,Prakash Patel,prakash.patel@outlook.com,+91-9337697327,Bangalore,2024-05-03,Speaker ,Accessories,2,4911.95,5,Credit Card,Cancelled
+1261,  Suresh Babu ,suresh.babu23@gmail.com,95050 21295,Kolkata,19.12.2024,Keyboard,Accessories,1,Rs. 1534,15,UPI,Returned
+1262,Sanjay Nair,sanjay.nair@hotmail.com,9611636452,Delhi,2025-05-21,Router,Office ,1,2871.58,20,UPI,Delivered
+1263,Ravi Babu,N/A,92979-16547,hyderabad,2024-12-29,Headphones,ACCESSORIES,2,2645.06,5,UPI,Delivered
+1264,Divya Verma,divya.verma@hotmail.com,9328168585,Bangalore,-,Headphones,  Accessories ,NULL,"₹2,351",15,upi,Delivered
+1265,Arun Devi,arun.devi@gmail.com,09578025123,chennai,2024/07/07,Speaker,Accessories,3,4454.65,15%,cash on delivery,returned
+1266,  Priya Singh ,PRIYA.SINGH23@YAHOO.COM,93186 42081,N/A,01/06/2025,Laptop,Electronics,1,50345.25,0,NetBanking,nan
+1267,Ajay Singh,ajay.singh23@hotmail.com,98913 53422,chennai,11-10-2024,Laptop,Electronics,1,"57,540.83",N/A,upi,Delivered 
+1268,Suresh Reddy,suresh.reddy1@gmail.com,9402525247,Chennai,2024/11/05,Mouse,Accessories,4,724.23,10%,UPI,Delivered
+1269,Manoj Krishnan ,MANOJ.KRISHNAN@HOTMAIL.COM,9360963794,Chennai,2024/09/07,Monitor,  Electronics ,1,11547.51,10,UPI,  Delivered 
+1270,Ayesha Iyer,ayesha.iyer23@outlook.com,9387572470,CHENNAI,28/03/2024,Monitor,Electronics,1,"₹12,199",10,CreditCard,Delivered
+1271,ARUN BABU,arun.babu@hotmail.com,,Pune,20/10/2024,Webcam,Accessories,2,3078.71,0,Credit Card,delivered
+1272,  Farah Nair ,farah.nair@gmail.con,None,Mumbai,11-04-2025,Mouse,Accessories,3,831.89,,Upi,Pending
+1273,Anita Roy ,anita.roy@gmail.com,9494453070,hyderabad,12-08-2024,Mouse,Accessories,1,789.37,10,CASH ON DELIVERY,Delivered
+1274,Nisha Verma,nisha.verma@yahoo.com,9561035185,bangalore,11.11.2024,Printer,Office,4,8267.1,10,Net Banking,Delivered
+1275,Revathi Menon,revathi.menon@outlook.com,95244-68052,Madurai,18-01-2024,Keyboard,Accessories,1,1350.86,20,UPI,Delivered 
+1276,Nandini Patel,nandini.patel23@yahoo.com,9923615461,  Bangalore ,2024-11-13,Laptop,Electronics,one,50245.31,0,Credit Card,Returned
+1277,Ayesha Gupta,ayesha.gupta@yahoo.com,9720755455,  Bangalore ,2025-01-31,Printer,Office,1,9347.35,0,credit card,SHIPPED
+1278,Sanjay Babu,sanjay.babu@outlook.com,9335168815,Chennai,Jun 03 2025,Mouse,Accessories,1,726.42,20%,UPI,Delivered
+1279,  Priya Iyer ,PRIYA.IYER23@OUTLOOK.COM,9556617694,  Delhi ,2025-06-28,Mouse,Accessories,5,759.6,0%,UPI,Delivered
+1280,Divya Krishnan,divya.krishnan1@yahoo.com,95674-64629,Mumbai,20-11-2024,Webcam,nan,-1,3487.77,15%,Cash on Delivery,Delivered
+1281,Harish Das,harish.das1@hotmail.com,9606243870,  Hyderabad ,N/A,Speaker,Accessories,1,4903.56,10,,Returned
+1282,VIJAY NAIR,vijay.nair@outlook.com,9091811216,  Hyderabad ,27-05-2024,  Keyboard ,accessories,2,Rs. 1648,10,UPI,Delivered
+1283,Sanjay Babu,sanjay.babu@outlook.com,9335168815,CHENNAI,04/11/2024,Monitor,N/A,1,12361/-,10,CREDIT CARD,Pending
+1284,Ayesha Rao,ayesha.rao1@yahoo.com,90834 51996,Pune,2024-10-22,Mouse,Accessories,2,₹744,15,cash on delivery,Delivered
+1285,Nandini Patel,NANDINI.PATEL23@YAHOO.COM,9923615461,  Bangalore ,2024-03-12,Webcam,Accessories,3,"3,320.28",0,DebitCard,Delivered 
+1286,Meena Devi,meena.devi@outlook.com,9734543270,Mumbai,Oct 13 2024,Mouse ,Accessories,1,783.25,0,Debit Card,DELIVERED
+1287,Dinesh Ali,DINESH.ALI@OUTLOOK.COM,9822114772,Delhi,23/11/2024,Mouse,Accessories,2,744.63,15,credit card,RETURNED
+1288,Gokul Sharma,gokul.sharma23@gmail.com,99214 95927,Chennai,23/04/2025,Laptop,Electronics,1,58655.9,20,Upi,Delivered
+1289,Sanjay Nair,SANJAY.NAIR@HOTMAIL.COM,96116 36452,Delhi ,2025/03/04,Router,Office,5,"2,836.63",20,Credit Card,Cancelled
+1290,  Ayesha Krishnan ,ayesha.krishnan23@hotmail.com,9497757516,Delhi,12.07.2024,Mouse,  Accessories ,4,821.86,5%,Debit Card,  Delivered 
+1291,Rohit Das,rohit.das@yahoo.com,+91-9974324030,Chennai,26/04/2025,headphones,Accessories,1,,0,UPI,Cancelled
+1292,SURESH DEVI,suresh.devi23@hotmail.com,95237 11309,Delhi,-,WEBCAM,Accessories,2,3379.82,0,upi,Pending
+1293,ajay menon,AJAY.MENON1@GMAIL.COM,9382144229,bangalore,09-Nov-24,Mouse,Accessories,4,847.14,10,UPI,Delivered
+1294,Anita Devi,anita.devi1@outlook.com,9337440344,Delhi,2024-03-31,Router,Office,3,2925.58,0,Cash on Delivery,Delivered
+1295,Manoj Devi,MANOJ.DEVI23@HOTMAIL.COM,97041 88817,Chennai,Feb 28 2024,Headphones,ACCESSORIES,1,2579.78,0,CREDIT CARD,DELIVERED
+1296,  Nisha Devi ,nisha.devi23@hotmail.com,95405 35849,Chennai ,23/09/2024,Monitor,Electronics,1,10977.77,15,UPI,Delivered
+1297,SANJAY NAIR,sanjay.nair@hotmail.com,9611636452,Delhi,01-Jan-24,Keyboard,Accessories,3,nan,10,,Delivered
+1298,Meena Devi,meena.devi1@hotmail.com,+91-9390018054,Kolkata,2025/05/21,Keyboard,Accessories,2,"1,411.77",0,Credit Card,delivered
+1299,Harish Patel,HARISH.PATEL@HOTMAIL.COM,+91-9262183758,Pune ,Jul 27 2024,Mouse,Accessories,1,755.45,0,UPI,Delivered
+1300,Sneha Singh,sneha.singh@gmail.com,96484034,Chennai,2025/04/17,Tablet,Electronics,1,20176.63,5,Upi,Cancelled
+1301,  Nisha Ali ,nisha.ali@outlook.com,9930663561,Bangalore,2025-05-04,Printer,Office,1,8993.03,0,Credit Card,DELIVERED
+1302,  Divya Patel ,divya.patel@gmail.com,96318-00975,Chennai,May 09 2025,Mouse,Accessories,-,824.32,0,cash on delivery,Returned
+1303,Prakash Gupta,prakash.gupta1@gmail.com,9981162165,Chennai,2024-08-03,Keyboard,Accessories,1,1361.31,15%,CREDIT CARD,Delivered
+1304,Arun Verma,ARUN.VERMA@HOTMAIL.COM,9596357062,Bangalore,None,Keyboard,Accessories,1,"₹1,604",5,NetBanking,  Pending 
+1305,Arun Patel,arun.patel1@gmail.com,+91-9822753893,Coimbatore,2025-05-30,Printer,Office,1,9168.06,0%,Debit Card,Delivered
+1306,Revathi Pillai,REVATHI.PILLAI1@GMAIL.COM,9775142306,Kolkata,2024-09-26,Webcam,accessories,2,3508.43,15,UPI,Cancelled
+1307,NISHA MENON,nisha.menon@hotmail.com,9352547168,Mumbai,31.01.2024,MOUSE,Accessories,1,Rs. 785,5,DebitCard,Delivered
+1308,Revathi Gupta ,revathi.gupta@gmail.com,9693463553,BANGALORE,13.05.2024,Headphones,Accessories,1,Rs. 2256,5%,UPI,Delivered
+1309,Nandini Gupta,nandini.gupta1@yahoo.com,+91-9988265135,Mumbai,Jan 04 2025,Webcam,Accessories,1,3038.49,0,Credit Card,  Delivered 
+1310,Nandini Kumar,NANDINI.KUMAR23@YAHOO.COM,9219935215,  Kochi ,14-06-2024,Speaker,Accessories,2,4711.13,10,Debit Card,pending
+1311,Gokul Sharma,GOKUL.SHARMA23@GMAIL.COM,99214 95927,CHENNAI,07-May-24,Tablet,Electronics,1,22558/-,0%,U.P.I,DELIVERED
+1312,Sneha Singh,sneha.singh1@yahoo.com,99870-12365,Bangalore,Jun 18 2025,tablet,Electronics,1,22280.1,0,CashonDelivery,Delivered
+1313,  Naveen Reddy ,naveen.reddy1@gmail.com,9388521753,Hyderabad,2025-06-13,Printer,Office,1,N/A,0,Cash on Delivery,  Cancelled 
+1314,naveen iyer,naveen.iyer@yahoo.com,+91-9142646035,Chennai,28/06/2024,mouse,Accessories,1,749.06,5%,UPI,delivered
+1315,Nisha Menon,nisha.menon@hotmail.com,9352547168,Mumbai,2024-07-06,ROUTER,Office,1,2877.21,5,CreditCard,Delivered
+1316,Nandini Sharma,N/A,9983880306,nan,2024-07-22,Laptop,electronics,1,Rs. 56232,None,Cash on Delivery,Delivered
+1317,Prakash Das,prakash.das23@gmail.com,+91-9918248354,  Hyderabad ,25/03/2025,Router,Office,3,2559.4,5,Upi,Delivered
+1318,Nandini Devi,NULL,9342856565,Bangalore,2024-05-31,  Monitor ,Electronics,1,"₹10,822",10,NetBanking,Shipped
+1319,VIJAY REDDY,vijay.reddy@hotmail.com,9129541,-,Feb 11 2025,mouse,Accessories,1,838.41,20%,DEBIT CARD,Cancelled
+1320,Deepa Reddy,deepa.reddy@gmail.com,96773 05817,  Mumbai ,16-04-2025,Mouse,  Accessories ,2,Rs. 755,0,CashonDelivery,Delivered
+1321,  Karthik Anand ,karthik.anand@outlook.com,9944311446,Bangalore,2024/12/31,  Headphones ,Accessories,1,Rs. 2362,0,U.P.I,nan
+1322,KARTHIK KUMAR,karthik.kumar23@hotmail.com,9053323099,Kolkata,08/10/2024,Keyboard,Accessories,1,1573.56,10%,U.P.I,delivered
+1323,Ayesha Rao,ayesha.rao1@yahoo.com,90834-51996,Pune,13.06.2024,Webcam,Accessories,3,0,20,NetBanking,Delivered
+1324,Divya Patel,divya.patel@gmail.com,9631800975,Chennai,2024-12-22,  Keyboard ,Accessories,1,1386.07,15,Cash on Delivery,Cancelled
+1325,Ravi Raj,ravi.raj23@outlook.com,9106346502,Hyderabad,2024-05-15,Monitor,Electronics,1,12344.69,0,cash on delivery,Delivered 
+1326,Swathi  Nair,swathi.nair@outlook.com,09657744287,CHENNAI,Jun 07 2025,Headphones,  Accessories ,5,2271.9,0,Debit Card,pending
+1327,Divya Verma,DIVYA.VERMA@HOTMAIL.COM,9328168585,Bangalore ,2025-02-11,HEADPHONES,Accessories,2,2372.12,0,Credit Card,Delivered
+1328,Deepa Iyer ,DEEPA.IYER23@GMAIL.COM,N/A,Kolkata,2024-03-03,Mouse,Accessories,2,781.61,0,U.P.I,delivered
+1329,Swathi Kumar ,swathi.kumar@outlook.com,9352983840,coimbatore,Mar 24 2024,Keyboard,Accessories,1,1495.36,10,NET BANKING,  Cancelled 
+1330,Anita Verma,anita.verma@yahoo.com,9964281173,Bangalore,2025-02-19,Headphones,Accessories,1,2707.09,0,U.P.I,Delivered
+1331,Sanjay Gupta,sanjay.gupta@yahoo.com,9171998149,Bangalore,2024/11/27,PRINTER,OFFICE,2,8037.33,20%,gpay/upi,DELIVERED
+1332,Gokul Sharma,gokul.sharma1@hotmail.com,9805192954,Madurai,Jan 01 2024,Keyboard,Accessories,2,,0,Upi,Delivered
+1333,priya singh,PRIYA.SINGH23@YAHOO.COM,None,bangalore,Jun 25 2025,Monitor,Electronics,1,"11,853.29",15,Credit Card,-
+1334,Ayesha Anand,nan,9191931809,Chennai,2024-08-07,Tablet,Electronics,1,22961.1,0,CreditCard,Delivered
+1335,Divya Krishnan,divya.krishnan1@yahoo.com,+91-9567464629,  Mumbai ,Nov 10 2024,Keyboard,accessories,2,1438.55,0,CREDIT CARD,Delivered
+1336,Arun Patel,arun.patel1@gmail.con,9822753893,Coimbatore,2024-10-18,Mouse,Accessories,1,785.01,0,UPI,  Delivered 
+1337,Harish Patel,None,9262183,PUNE,25/02/2025,Router,Office,3,2578.13,10%,UPI,shipped
+1338,DEEPA IYER,DEEPA.IYER23@GMAIL.COM,91708 00391,Kolkata,2024/12/15,  Webcam ,Accessories,3,,0,U.P.I,Delivered
+1339,Lakshmi Sharma,lakshmi.sharma1@gmail.com,9842572,Bangalore,03-Dec-24,Speaker,Accessories,3,4754.78,5,DebitCard,Returned
+1340,Imran Rao,IMRAN.RAO1@YAHOO.COM,91901 56218,Chennai,2024-09-06,Keyboard,Accessories,3,1442.65,10,credit card,Delivered
+1341,Ayesha Anand,AYESHA.ANAND@YAHOO.COM,9191931809,Chennai,2025-06-17,Keyboard,Accessories,one,1627.42,5,CASH ON DELIVERY,Shipped
+1342,Harish Das,harish.das1@hotmail.com,+91-9606243870,Hyderabad,2024/06/07,Mouse,Accessories,1,786.62,10,credit card,Delivered
+1343,KARTHIK NAIR,KARTHIK.NAIR@OUTLOOK.COM,N/A,  Kolkata ,2025-03-25,Printer,Office,1,8108.12,20,UPI,  Delivered 
+1344,Manoj Nair,N/A,9192744441,Chennai,2025-03-05,Headphones,Accessories,1,2686.89,5,Upi,Delivered
+1345,Karthik Anand,karthik.anand@outlook.com,9944311446,Bangalore,31.10.2024,Headphones,Accessories,1,"2,377.76",10%,UPI,Delivered
+1346,Karthik Nair,karthik.nair@outlook.com,9388117037,Kolkata,2024/04/05,Mouse,Accessories,2,867.81,0,CREDIT CARD,Pending
+1347,gokul patel,gokul.patel@yahoo.com,9720138926,Bangalore,2024/09/28,  Mouse ,accessories,1,820.05,15%,CreditCard,delivered
+1348,Sanjay Babu,SANJAY.BABU@OUTLOOK.COM,9335168815,Chennai,06/01/2024,speaker,Accessories,1,4670.1,5%,debit card,Delivered
+1349,Arun Sharma,arun.sharma23@yahoo.com,9752995718,CHENNAI,Jan 01 2024,Router,Office,2,2600.27,5,Cash on Delivery,Delivered
+1350,nandini patel,nandini.patel23@yahoo.com,+91-9923615461,Bangalore,2024-08-09,  Keyboard ,Accessories,1,1505.63,5,Credit Card,Delivered
+1351,meena pillai,meena.pillai@outlook.com,98237 87183,  Bangalore ,13-11-2024,Mouse,Accessories,1,750.71,0,UPI,Delivered
+1352,NULL,lakshmi.iyer@gmail.com,97167-18910,BANGALORE,2024-06-30,Router,Office,3,"2,661.58",5,UPI,Cancelled
+1353,Pooja Rao,pooja.rao@gmail.com,97628 02808,chennai,09/12/2024,Keyboard,Accessories,1,1372.05,5,CREDIT CARD,Delivered
+1354,  Meena Ali ,meena.ali23@gmail.com,9826289869,  Chennai ,12-Mar-24,Printer,Office,4,8066.27,10,Credit Card,  Shipped 
+1355,Prakash Gupta,prakash.gupta@hotmail.com,09573708281,Chennai,24-Feb-24,Tablet,Electronics,1,Rs. 21446,10%,gpay/upi,Shipped
+1356,Deepa Anand,deepa.anand1@gmail.con,9846722076,Chennai,2024-01-25,Tablet,Electronics,1,20852.77,10,cash on delivery,Delivered
+1357,Meena  Ali,meena.ali23@gmail.com,+91-9826289869,Chennai,2024/01/07,Speaker,Accessories,1,NULL,15,Credit Card,Delivered
+1358,Ravi Babu,N/A,92979-16547,hyderabad,2024-12-29,Headphones,ACCESSORIES,2,2645.06,5,UPI,Delivered
+1359,GOKUL GUPTA,gokul.gupta23@outlook.com,+91-9640269417,Mumbai,2025/03/21,Laptop,Electronics,1,52083.0,5,upi,Pending
+1360,Deepa Das,deepa.das@yahoo.com,9827291492,mumbai,2024-10-12,Mouse,,1,Rs. 762,nan,CreditCard,Delivered
+1361,Deepa Verma,DEEPA.VERMA@HOTMAIL.COM,9488803671,Hyderabad,2024-09-17,Keyboard,Accessories,1,1537.35,5,UPI,  Delivered 
+1362,  Prakash Gupta ,prakash.gupta1@outlook.com,+91-9743241187,CHENNAI,2024-03-20,Mouse,Accessories,NULL,832.53,10%,cash on delivery,Pending
+1363,NULL,suresh.ali23@yahoo.com,9423889068,Hyderabad,2025-05-19,Monitor,Electronics,1,11942.78,0%,Debit Card,delivered
+1364,Prakash Devi,prakash.devi@hotmail.com,9640047310,Madurai,2024/03/14,Monitor,Electronics,1,11662.95,5,Upi,Returned
+1365,Ayesha Iyer,-,9387572470,Chennai,17-Jun-24,Keyboard,Accessories,2,nan,0%,Net Banking,  Pending 
+1366,  Revathi Pillai ,revathi.pillai1@gmail.com,+91-9775142306,Kolkata,22.04.2024,Keyboard,Accessories,3,1606.56,5%,Debit Card,Cancelled
+1367,NULL,nisha.menon@hotmail.com,+91-9352547168,Mumbai,05/02/2024,Mouse,Accessories,2,-,20,UPI,Shipped
+1368,deepa das,deepa.das@yahoo.com,98272-91492,Mumbai,03/09/2024,Headphones,ACCESSORIES,None,2383.52,5,,Cancelled
+1369,Ravi Raj,RAVI.RAJ23@OUTLOOK.COM,91063 46502,Hyderabad,05-04-2024,Monitor,Electronics,1,11684.74,15,UPI,Pending
+1370,Imran Krishnan,imran.krishnan23@hotmail.com,9379617257,Delhi,19-02-2024,Mouse,Accessories,1,871.48,0,CreditCard,  Delivered 
+1371,NAVEEN SHARMA,NAVEEN.SHARMA1@HOTMAIL.COM,91020-19733,Delhi,20/04/2024,Keyboard,Accessories,5,1542.03,0,UPI,DELIVERED
+1372,Naveen Singh,NAVEEN.SINGH23@GMAIL.COM,9722023713,Bangalore,2025/02/18,Mouse,Accessories,4,811.62,0,NULL,Shipped
+1373,Sneha Singh,sneha.singh@gmail.com,9648403467,Chennai,2024-08-13,Router,Office,1,2914.94,15,Debit Card,Delivered
+1374,VIJAY ANAND,vijay.anand1@hotmail.com,+91-9087337530,Hyderabad ,05/09/2024,Mouse ,Accessories,1,826.54,20,Net Banking,Delivered
+1375,priya singh,priya.singh23@yahoo.com,9318642081,Bangalore,2025-05-22,Keyboard,Accessories,1,"₹1,600",15,Credit Card,Returned
+1376,Deepa Devi,deepa.devi23@hotmail.com,9861057122,  Kolkata ,2024-10-07,Monitor,Electronics,2,"12,315.25",15,Cash on Delivery,Cancelled 
+1377,Deepa Das,deepa.das@yahoo.com,98272 91492,Mumbai,28-07-2024,Keyboard,Accessories,1,1483.66,20,CreditCard,Pending 
+1378,Gokul Nair,gokul.nair1@yahoo.com,9228022758,Chennai,2025-01-24,Speaker,Accessories,1,4092.14,5,Debit Card,delivered
+1379,  Karthik Anand ,None,9944311446,Bangalore,2024-05-20,-,Electronics,1,"₹21,888",5,Credit Card,Delivered
+1380,Anita Nair,anita.nair@gmail.com,+91-9408727065,CHENNAI,May 06 2025,Speaker,Accessories,1,4122.96,15,net banking,delivered
+1381,Ravi Devi,ravi.devi1@gmail.com,9549030,Delhi ,09-07-2024,Headphones,Accessories,1,2339.95,0,nan,Shipped
+1382,Sneha Gupta,sneha.gupta1@yahoo.com,9145563020,Chennai,07-01-2024,Laptop,Electronics,2,55438.13,10,Cash on Delivery,Delivered
+1383,Swathi Menon,,995593328,Kochi,30/11/2024,Mouse,  Accessories ,4,847.08,15,Upi,Shipped
+1384,Revathi Menon,revathi.menon@outlook.com,+91-9524468052,None,2024-01-13,Headphones,Accessories ,1,2573.95,0,Net Banking,Cancelled
+1385,Gokul Devi,GOKUL.DEVI23@HOTMAIL.COM,9421496963,Mumbai,2024/04/12,Mouse,Accessories,2,788.11,10%,DebitCard,DELIVERED
+1386,Harish Krishnan,harish.krishnan23@hotmail.com,9106962395,Chennai,nan,Keyboard,ACCESSORIES,2,1484.69,5,CashonDelivery,Delivered
+1387,Farah  Menon,farah.menon23@outlook.con,9232812961,Mumbai,2024-12-28,Monitor,Electronics,1,10840.13,10,Cash on Delivery,  Delivered 
+1388,  Ravi Das ,,9259618773,Chennai,04/05/2025,Headphones,Accessories,3,2409.76,0,N/A,Delivered
+1389,Nandini Patel,nandini.patel@gmail.com,9133629586,Pune,2024-11-21,  Keyboard ,Accessories,1,"1,488.73",10,DEBIT CARD,Shipped
+1390,Karthik Rao,karthik.rao@outlook.com,9905359709,delhi,28/10/2024,Laptop,Electronics,1,59034.5,15,CASH ON DELIVERY,Delivered
+1391,Prakash Gupta,prakash.gupta1@gmail.com,9981162165,  Chennai ,2025-05-10,Printer,office,2,9106.83,15,UPI,  Shipped 
+1392,Karthik Singh,karthik.singh@gmail.com,9567392545,Chennai,01/04/2025,Keyboard,Accessories,3,Rs. 1373,10,UPI,Delivered
+1393,Sneha Gupta ,sneha.gupta23@gmail.com,96535 27095,Hyderabad,2025-04-08,Mouse,Accessories,1,746.05,5,upi,Delivered
+1394,Naveen Iyer,naveen.iyer@yahoo.com,9142646035,CHENNAI,2024-04-08,Keyboard,Accessories,2,1438.48,0%,UPI,  Cancelled 
+1395,sneha verma,SNEHA.VERMA23@OUTLOOK.COM,+91-9765441579,Coimbatore,2025-05-14,Mouse,Accessories,1,851.77,0,CREDIT CARD,Shipped
+1396,Rohit Devi,rohit.devi1@hotmail.com,9367650180,-,04/07/2024,Mouse,Accessories,1,745.2,0%,Cash on Delivery,Pending
+1397,Swathi Menon,swathi.menon23@yahoo.com,9955933280,KOCHI,10-07-2024,Mouse,Accessories,1,806.28,20,gpay/upi,Delivered 
+1398,  Sneha Roy ,sneha.roy1@outlook.com,+91-9969417822,Chennai,2024-06-08,Webcam,,2,3517.52,-10,UPI,  Delivered 
+1399,rohit kumar,rohit.kumar@gmail.com,91094-87469,None,2024-10-11,Mouse,Accessories,3,805.53,5%,UPI,delivered
+1400,Arun Patel,arun.patel1@gmail.com,9822753893,Coimbatore,29/12/2024,Headphones,Accessories,4,"2,354.47",10%,UPI,Delivered
+1401,KAVYA PATEL,kavya.patel@outlook.com,95344 76163,Hyderabad,2025/05/10,Webcam,Accessories,1,3320.31,10,NET BANKING,Cancelled
+1402,PRIYA PATEL,PRIYA.PATEL@HOTMAIL.COM,9016490711,  Chennai ,Apr 26 2025,Monitor,Electronics,1,-,5,Debit Card,delivered
+1403,Swathi Nair,swathi.nair@outlook.com,96577-44287,Chennai,2024-12-02,Headphones,Accessories,1,"2,385.37",10,UPI,Returned
+1404,Prakash Das,prakash.das23@gmail.com,9918248354,Hyderabad,2024-01-23,  Keyboard ,Accessories,3,,0,Debit Card,Cancelled
+1405,ROHIT PILLAI,rohit.pillai@outlook.com,09398432518,Kochi,02/12/2024,Laptop,Electronics,1,58596.72,5,Upi,Delivered
+1406,Rohit Menon,rohit.menon@hotmail.com,9068530636,Bangalore,2025-04-14,Keyboard,Accessories,2,1366.14,0,U.P.I,Shipped
+1407,Rohit Raj,rohit.raj1@yahoo.com,09876575539,Chennai,2024-06-29,Mouse,Accessories,N/A,₹735,0%,gpay/upi,Delivered
+1408,Divya Roy,divya.roy@outlook.com,+91-9589641182,DELHI,07/03/2024,Printer,Office,3,"₹9,296",-,UPI,cancelled
+1409,Revathi Gupta,N/A,9056440212,PUNE,2024-11-29,Keyboard,Accessories,2,1415.18,nan,Credit Card,Delivered
+1410,Ajay  Singh,ajay.singh23@hotmail.com,98913 53422,  Chennai ,2024-11-21,Mouse,Accessories,2,826.06,5,Credit Card,Delivered
+1411,Swathi Menon,swathi.menon23@yahoo.com,9955933280,KOCHI,15/07/2024,Laptop,Electronics,1,-500,15,NetBanking,Delivered
+1412,Naveen Iyer,naveen.iyer@yahoo.com,9986249692,BANGALORE,2025-01-12,Headphones,Accessories,2,2295.11,5,Upi,delivered
+1413,Suresh Babu,suresh.babu23@gmail.com,95050 21295,  Kolkata ,26-Nov-24,Keyboard,ACCESSORIES,2,1614.93,nan,NetBanking,Delivered
+1414,Divya Pillai,divya.pillai23@outlook.com,9997764459,Hyderabad,2025-04-09,speaker,Accessories,4,4342.89,10,UPI,Delivered
+1415,Karthik Gupta,karthik.gupta1@gmail.com,9963838722,  Mumbai ,2025-06-12,Keyboard,accessories,3,"1,386.43",5,UPI,NULL
+1416,Karthik Reddy,karthik.reddy@gmail.com,95863-68372,chennai,08-03-2025,Router,Office,3,2955.97,0,UPI,  Delivered 
+1417,  Imran Anand ,IMRAN.ANAND23@GMAIL.COM,9373573519,Pune,13/05/2025,  Mouse ,Accessories,2,₹811,-,DEBIT CARD,DELIVERED
+1418,Divya Roy,NULL,95896 41182,Delhi,2024-10-01,Printer,Office,1,8919.0,15,NET BANKING,Delivered
+1419,Swathi Anand,SWATHI.ANAND23@HOTMAIL.COM,+91-9045424956,Pune,23/11/2024,Laptop,ELECTRONICS,2,59998.63,0%,cash on delivery,Shipped
+1420,Anita Nair,anita.nair@yahoo.com,98741 65392,Chennai,2025-06-15,Webcam,Accessories,1,N/A,15,cash on delivery,Delivered
+1421,Suresh Reddy,suresh.reddy1@gmail.com,94025-25247,Chennai,2024-10-03,Keyboard,Accessories,1,1460.51,10,UPI,Delivered
+1422,Anita Roy ,anita.roy@gmail.com,9494453070,hyderabad,12-08-2024,Mouse,Accessories,1,789.37,10,CASH ON DELIVERY,Delivered
+1423,Revathi Reddy,revathi.reddy23@yahoo.com,977495668,chennai,Feb 13 2024,Router ,Office,2,2779.53,0,credit card,Delivered
+1424,Prakash Das,prakash.das23@gmail.com,9918248354,HYDERABAD,2024-01-23,  Keyboard ,Accessories,3,,0,Debit Card,cancelled
+1425,Naveen Iyer,naveen.iyer@yahoo.com,9986249692,Bangalore,27-Mar-24,Keyboard,Accessories,1,1429/-,20,Debit Card,Delivered
+1426,Anita Sharma,anita.sharma@gmail.com,9896605353,Hyderabad,2024/05/06,Mouse,Accessories,1,757.59,15,upi,Delivered
+1427,Anita Roy,anita.roy@gmail.com,9494453070,hyderabad,Aug 02 2024,ROUTER,None,2,2864.9,15,,Returned
+1428,Priya Singh,priya.singh23@yahoo.com,+91-9318642081,Bangalore,27/09/2024,Speaker,Accessories,one,4229.3,20%,gpay/upi,Delivered
+1429,Farah Iyer,farah.iyer23@gmail.com,99366 17056,Bangalore,2024-01-31,Tablet,Electronics,1,23815.92,0,debit card,Delivered
+1430,Arun Pillai,ARUN.PILLAI@YAHOO.COM,9304295770,PUNE,2024-06-04,Monitor,Electronics,1,"12,031.31",0%,UPI,  Delivered 
+1431,Naveen Gupta,naveen.gupta@hotmail.com,+91-9382948470,None,26.02.2024,Mouse,ACCESSORIES,1,839.41,5,Debit Card,Delivered
+1432,Gokul Sharma,gokul.sharma1@hotmail.com,9805192954,madurai,2024/05/01,Keyboard,Accessories,4,1637.91,20,upi,Pending
+1433,Sanjay Babu,sanjay.babu@outlook.com,9335168815,Chennai,2024-10-04,NULL,ELECTRONICS,1,11389.52,5%,,N/A
+1434,Divya Pillai,None,9199954139,Kochi,2024-10-06,Monitor,Electronics,1,Rs. 12206,0,-,Delivered
+1435,None,ayesha.gupta1@hotmail.com,9432308834,Chennai,2025-06-20,Laptop,Electronics,1,56906.42,5,nan,  Delivered 
+1436,Imran Singh,imran.singh@yahoo,-,KOLKATA,20-11-2024,Monitor,Electronics,1,12016.13,5,U.P.I,delivered
+1437,Divya Patel,divya.patel@gmail.com,96318 00975,-,2024-07-04,Keyboard,Accessories,1,1466.07,0,Cash on Delivery,Returned
+1438,Vijay Anand,None,9087337530,Hyderabad,2024-08-15,Mouse,Accessories,4,826.4,0,UPI,Delivered
+1439,Suresh Verma,suresh.verma@gmail.com,95657 20351,Delhi,2024-08-08,Headphones,Accessories,3,2536.99,10,gpay/upi,  Delivered 
+1440,Suresh Verma,suresh.vermagmail.com,95657 20351,None,02/08/2024,Tablet,Electronics,2,22987.88,0,gpay/upi,Delivered
+1441,Swathi Nair,swathi.nair@outlook.com,9657744287,Chennai,2024-10-04,Laptop,Electronics,1,58137.9,5,upi,  Delivered 
+1442,Meena Devi,meena.devi@outlook.com,NULL,MUMBAI,Oct 08 2024,Printer,Office,1,8746.12,-,DEBIT CARD,delivered
+1443,Anita Nair,anita.nair@yahoo.com,+91-9874165392,Chennai,07/03/2024,Headphones,Accessories,4,2556.16,10,credit card,Cancelled
+1444,Nandini Patel,nandini.patel23@yahoo.com,99236 15461,Bangalore,2025-02-18,Keyboard,Accessories,1,1631.46,0%,Cash on Delivery,Cancelled
+1445,Meena Gupta,meena.gupta1@yahoo.com,9669540043,Chennai,21-May-25,Mouse,Accessories,1,845.88,0%,UPI,Delivered
+1446,Vijay Reddy,VIJAY.REDDY@YAHOO.COM,9176118736,Kochi,2024-10-30,Router,Office,2,2612.74,10,UPI,Pending
+1447,Nandini Menon,nandini.menon@gmail.com,9627081878,Hyderabad,2024-11-25,Laptop,Electronics,1,55377.01,10%,CreditCard,Delivered
+1448,Manoj Das,manoj.das@hotmail.com,+91-9912604378,Hyderabad,2024-12-08,Mouse,Accessories,1,812.07,None,Debit Card,Pending
+1449,Priya Singh,priya.singh23@yahoo.com,93186 42081,bangalore,2024-10-12,Speaker,Accessories,2,4186.85,,Net Banking,Delivered
+1450,Karthik Singh,nan,9567392545,Chennai,23/04/2024,Tablet,Electronics,1,21425.57,20%,Cash on Delivery,Delivered
+1451,  Sanjay Menon ,sanjay.menon@gmail.com,9576634922,COIMBATORE,06-02-2024,Laptop,Electronics,1,53762.8,5,credit card,Shipped
+1452,Revathi Singh,revathi.singh@gmail.com,+91-9806834952,Bangalore,03-04-2024,Webcam,Accessories,4,3119.77,NULL,CREDIT CARD,Delivered
+1453,Imran Singh,imran.singh@yahoo,-,Kolkata,20-11-2024,Monitor,Electronics,1,12016.13,5,U.P.I,DELIVERED
+1454,  Ravi Raj ,ravi.raj23@outlook.com,+91-9106346502,Hyderabad,02-07-2024,Keyboard,Accessories ,1,1617.67,0,UPI,cancelled
+1455,Deepa Pillai,deepa.pillai@yahoo.com,+91-9802621954,Kochi,15-05-2025,  Mouse ,Accessories,1,852.08,0,UPI,Shipped
+1456,Prakash Gupta,prakash.gupta@hotmail.com,9573708281,Chennai,13.09.2024,Mouse,Accessories,1,739.81,5,UPI,Delivered
+1457,HARISH KRISHNAN,harish.krishnan23@hotmail.com,9106962395,Chennai,18/03/2025,Headphones,Accessories,3,2497.27,10%,UPI,Cancelled
+1458,Arun Verma,arun.verma@hotmail.com,94483240,Hyderabad,2024-07-10,Mouse,Accessories,1,748.63,5,CreditCard,Cancelled
+1459,Nandini Roy,nandini.roy@hotmail.com,9760359558,kochi,2024-10-21,Mouse,Accessories,1,752.57,10,Credit Card,  Delivered 
+1460,Ayesha Rao,ayesha.rao1@yahoo.com,9952713783,Chennai,2024/08/04,Monitor,  Electronics ,1,NULL,0,CreditCard,Delivered
+1461,Ravi Sharma,ravi.sharma@hotmail.com,90631 38122,MADURAI,Apr 19 2025,Monitor,Electronics,1,10808.93,0%,Cash on Delivery,DELIVERED
+1462,Sneha Singh,sneha.singh1@yahoo.com,99870 12365,Bangalore,29.11.2024,Headphones,Accessories,1,2334.6,10,UPI,Delivered
+1463,Ayesha Kumar,ayesha.kumar@gmail.com,9693128395,  Hyderabad ,31.03.2024,Speaker,Accessories,3,4580.83,5,debit card,  Delivered 
+1464,Prakash  Patel,PRAKASH.PATEL@OUTLOOK.COM,93376973,BANGALORE,11-Apr-24,Laptop,Electronics,1,"52,201.56",nan,U.P.I,Delivered
+1465,  Vijay Nair ,vijay.nair@gmail.com,9133077447,Kochi,2024-07-10,Headphones,Accessories,1,2630.45,0,CashonDelivery,CANCELLED
+1466,ANITA SINGH,anita.singh@yahoo.com,+91-9840342502,Delhi,17/06/2025,Webcam,  Accessories ,2,2918.33,None,Upi,  Delivered 
+1467,Anita Nair,anita.nair@hotmail.com,9425961652,Delhi,30-01-2025,KEYBOARD,Accessories,4,nan,20,N/A,returned
+1468,Prakash Gupta ,prakash.gupta1@gmail.com,9981162165,Chennai,2025/02/05,MONITOR,Electronics,1,13042.64,0,Cash on Delivery,  Cancelled 
+1469,Rohit Roy,rohit.roy@outlook.com,9436698180,BANGALORE,2024-06-20,Mouse,Accessories,2,806.23,0,UPI,Delivered
+1470,Anita Roy,anita.roy@gmail.com,9086134680,,2025-04-19,Keyboard,Accessories,1,-,0,Debit Card,Delivered
+1471,swathi nair,swathi.nair@hotmail.com,99602998,Delhi,2025-05-18,Tablet,Electronics,1,23382.6,0,credit card,  Shipped 
+1472,Meena Ali,None,+91-9826289869,nan,2025-04-30,Router,Office,2,2997.34,0,gpay/upi,Delivered
+1473,Rohit Devi,rohit.devi1@hotmail.com,9367650180,Chennai,2025-06-18,Keyboard,Accessories,1,"1,571.32",0,UPI,Delivered
+1474,arun sharma,arun.sharma1@hotmail.com,9688872864,Mumbai,2024-10-14,Mouse,Accessories,-1,785.99,20%,UPI,Delivered
+1475,Anita Verma ,anita.verma@yahoo.com,9964281173,Bangalore,2024-10-19,Monitor,Electronics,1,12243.73,5,Debit Card,Delivered
+1476,REVATHI SINGH,revathi.singh@gmail.com,9806834952,Bangalore,28/06/2024,Printer,Office,1,7937.51,5%,UPI,Shipped
+1477,Swathi Menon,swathi.menon23@yahoo.com,9955933280,KOCHI,15/07/2024,Laptop,Electronics,1,-500,15,NetBanking,Delivered
+1478,Sneha Roy,sneha.roy1@outlook.com,9969417822,Chennai,09-May-24,Tablet,Electronics,1,20766.95,10,UPI,returned
+1479,Naveen Devi,naveen.devi1@outlook.com,91836 58012,Bangalore,25-12-2024,Mouse,Accessories,nan,825.1,0,UPI,Returned
+1480,-,karthik.kumar23@hotmail.com,90533 23099,kolkata,16-Oct-24,Tablet,Electronics,1,-,10%,Credit Card,  Delivered 
+1481,  Ayesha Krishnan ,ayesha.krishnan@yahoo.com,+91-9752764464,Mumbai ,26/06/2025,Monitor,Electronics,1,12134/-,5,U.P.I,  Delivered 
+1482,Imran  Rao,N/A,,Chennai,2024-04-07,  Printer ,Office,1,8597.12,10,NetBanking,DELIVERED
+1483,Manoj  Rao,manoj.rao@yahoo.com,9273526783,Kolkata,01-Jun-24,Router,Office,3,Rs. 3018,5%,,Delivered
+1484,nandini patel,nandini.patel@gmail.com,9133629586,Pune,2025/06/09,Tablet,Electronics,1,"₹19,985",0,net banking,Cancelled
+1485,ayesha pillai,ayesha.pillai23@hotmail.com,9386916700,Hyderabad,2024-01-15,Headphones,Accessories,1,"₹2,323",10,Credit Card,Pending
+1486,Gokul Sharma,gokul.sharma23@gmail.com,9921495927,Chennai,2024-02-21,Monitor,Electronics,1,13063.85,10,UPI,Delivered
+1487,Sanjay Reddy,sanjay.reddy@outlook.com,94178-74851,Bangalore,16/03/2025,Speaker,Accessories,2,4351.58,20,Net Banking,Delivered
+1488,Priya Patel,priya.patel@hotmail.com,9016490711,  Chennai ,26-May-24,  Keyboard ,Accessories,1,1578.92,10%,NET BANKING,Pending
+1489,Deepa Anand,deepa.anand1@gmail.com,None,Chennai,22/12/2024,Router,  Office ,1,"2,708.95",-10,UPI,Delivered
+1490,Deepa Anand,deepa.anand1@gmail.com,98467-22076,Chennai,16/01/2025,Tablet,Electronics,1,,10,gpay/upi,  Delivered 
+1491,Anita Nair,anita.nair@gmail.com,+91-9408727065,Chennai,16-05-2025,Mouse,accessories,1,778.53,,Net Banking,Cancelled 
+1492,Nandini Patel,nandini.patel@gmail.com,9811506454,  Chennai ,24.03.2025,Headphones,Accessories,3,"₹2,642",10%,UPI,Pending
+1493,Anita Rao,anita.rao@outlook.com,9840167814,BANGALORE,2024/07/18,Keyboard,Accessories,2,"₹1,440",0,gpay/upi,pending
+1494,Imran Ali,imran.ali@outlook.com,9386329645,hyderabad,2024-04-12,Mouse,Accessories,2,768.34,5,gpay/upi,Delivered
+1495,anita roy,ANITA.ROY@GMAIL.COM,9086134680,Kochi,02-02-2024,Headphones,Accessories,1,2401/-,10,upi,Delivered
+1496,Harish Patel,harish.patel@hotmail.com,926218375,Pune,2024-01-21,HEADPHONES,Accessories,2,2649.73,10,net banking,Delivered
+1497,  Karthik Anand ,karthik.anand@outlook.com,nan,Bangalore,2024-12-30,Mouse,Accessories,1,774.08,0,Debit Card,Shipped
+1498,Arun Ali,,91056-38762,Chennai,16-10-2024,TABLET,Electronics,1,20273/-,5,UPI,  Delivered 
+1499,  Kavya Singh ,kavya.singh@outlook.com,,Chennai,Dec 10 2024,Mouse,Accessories,1,813.43,5,UPI,Delivered 
+1500,Anita Roy,anita.roy@hotmail.com,9985526432,Bangalore,2024-04-09,Headphones,accessories,4,2600.55,5%,CashonDelivery,Delivered
+1501,Sanjay Rao,SANJAY.RAO1@OUTLOOK.COM,+91-9643359201,Pune,13/11/2024,Printer,Office,1,7915.08,5,N/A,Shipped
+1502,Naveen Devi,naveen.devi1@outlook.com,9183658012,Bangalore,2024-12-29,Tablet,Electronics,1,23046.34,5,UPI,Shipped
+1503,Deepa Kumar,N/A,9401555315,Chennai,12/04/2025,Webcam,accessories,1,3345.72,0%,CREDIT CARD,None
+1504,Imran Roy,IMRAN.ROY23@OUTLOOK.COM,9005112772,Chennai,2025-01-28,Headphones,Accessories,5,2279.86,15,Cash on Delivery,  Delivered 
+1505,  Revathi Anand ,revathi.anand1@yahoo.com,9941983041,  Delhi ,12/01/2025,Router,Office,1,Rs. 2585,10%,NetBanking,cancelled
+1506,Lakshmi Ali,lakshmi.ali23@outlook.com,9114313,Pune,29-Jun-25,  Headphones ,Accessories,3,Rs. 2428,10,DEBIT CARD,Returned
+1507,Ravi Raj,ravi.raj23@outlook.com,91063-46502,  Hyderabad ,2024-05-10,Laptop,ELECTRONICS,None,53798.54,10,Net Banking,Delivered
+1508,Nandini Kumar,NANDINI.KUMAR23@YAHOO.COM,9219935215,  Kochi ,14-06-2024,Speaker,Accessories,2,4711.13,10,Debit Card,pending
+1509,Imran  Reddy,imran.reddy@gmail.com,+91-9848742118,Chennai,2025/01/11,Printer,Office,2,8260.38,0,UPI,Cancelled
+1510,Swathi Menon,swathi.menon23@yahoo.com,9955933280,Kochi,2024-10-09,Tablet,Electronics,2,20468.12,5,Credit Card,Delivered
+1511,Manoj Devi,manoj.devi23@hotmail.com,9704188817,Chennai,2025-03-30,Mouse,Accessories,1,855.57,5,UPI,Delivered
+1512,Farah  Babu,farah.babu@yahoo.com,9452474024,Chennai,20-05-2024,Speaker,Accessories,2,4461.78,NULL,U.P.I,Cancelled
+1513,Ravi Devi,ravi.devi1@gmail.com,9549030016,Delhi,NULL,Mouse,Accessories,3,778.02,0,Credit Card,  Shipped 
+1514,  Manoj Nair ,manoj.nair23@gmail.com,+91-9932595710,Hyderabad,12/10/2024,Router,Office,1,"₹2,684",15,Credit Card,DELIVERED
+1515,Sanjay Gupta,SANJAY.GUPTA@YAHOO.COM,9171998149,Bangalore,2024-10-11,Headphones,Accessories,1,"2,446.12",0%,UPI,  Shipped 
+1516,Nandini Iyer,nandini.iyer@gmail.com,956138581,Chennai,2024-08-27,Router,Office,3,nan,5%,Debit Card,Pending
+1517,Prakash Gupta,prakash.gupta@gmail.com,+91-9910397267,Kochi ,2025/02/28,Mouse,Accessories,1,₹724,10%,Credit Card,Delivered
+1518,Sanjay Patel,SANJAY.PATEL23@YAHOO.COM,9190268310,Delhi,2025-05-14,Webcam,Accessories,2,3019.18,0,CREDIT CARD,Delivered
+1519,Vijay Verma,vijay.verma@gmail.com,9163367654,Mumbai,2024/09/14,Headphones,ACCESSORIES,1,2720.31,nan,upi,Cancelled
+1520,Suresh Patel,suresh.patel@gmail.com,9157976971,Mumbai,24/12/2024,Router,Office,1,2680.56,0,Cash on Delivery,Delivered
+1521,Naveen Sharma,naveen.sharma@hotmail.com,9499065055,Chennai,2025-02-12,Mouse,Accessories,2,814.97,10,Debit Card,Shipped
+1522,Imran Singh,IMRAN.SINGH1@GMAIL.COM,09255380450,Mumbai,2024-10-29,Monitor,Electronics,1,11468.45,5,UPI,Shipped
+1523,Anita  Verma,anita.verma@yahoo.com,9964281173,bangalore,2025-05-06,Keyboard ,Accessories,,1391.24,0%,NET BANKING,Delivered
+1524,Prakash Gupta,PRAKASH.GUPTA@GMAIL.COM,9910397267,KOCHI,2024-10-03,Headphones,Accessories,1,2485.06,0,DebitCard,Pending
+1525,Deepa Verma,DEEPA.VERMA@HOTMAIL.COM,9488803671,Hyderabad,2025-03-14,Mouse,Accessories,2,738.14,0,UPI,Delivered
+1526,vijay roy,vijay.roy23@yahoo.com,96924307,Hyderabad,20/03/2025,Speaker,Accessories,3,"4,914.02",15,U.P.I,Cancelled
+1527,Ayesha Roy,ayesha.roy1@gmail.com,+91-9977718659,Delhi,30-Jun-24,Mouse,Accessories,1,852.18,5,Credit Card,pending
+1528,Arun Ali,arun.ali23@yahoo.com,91056 38762,NULL,28-Sep-24,Router,Office,2,2657.71,-,U.P.I,Delivered
+1529,Imran Anand,imran.anand1@hotmail.com,9565599598,Bangalore,23-Dec-24,  Speaker ,Accessories,1,4836/-,10,UPI,Cancelled
+1530,Dinesh  Rao,dinesh.rao@outlook.com,91733 24279,KOCHI,2025/05/30,Headphones,Accessories,2,2349.73,0,Debit Card,Delivered
+1531,nan,gokul.sharma1@hotmail.com,+91-9805192954,Madurai,2024-01-11,  Router ,Office,1,3031.05,None,Cash on Delivery,Delivered
+1532,Revathi Ali,revathi.ali@yahoo.com,+91-9065242962,BANGALORE,25/06/2024,Headphones,Accessories,1,2650.02,5,Upi,Delivered
+1533,Revathi Menon,revathi.menon@outlook.com,9524468052,Madurai,05-02-2024,Mouse,Accessories,1,816.23,0,Debit Card,Returned
+1534,  Nandini Patel ,NANDINI.PATEL@GMAIL.COM,981150645,Chennai,2024/05/14,Speaker,ACCESSORIES,1,4075/-,15%,CASH ON DELIVERY,Delivered
+1535,Nandini Patel,nan,9811506454,Chennai,Nov 26 2024,Headphones,Accessories,1,2274.59,20,Cash on Delivery,  Delivered 
+1536,Karthik Sharma,KARTHIK.SHARMA@OUTLOOK.COM,9679384930,Kolkata,2024-03-07,Router,Office,5,3078.71,15%,Cash on Delivery,DELIVERED
+1537,Sneha Verma,NULL,97654 41579,COIMBATORE,02/02/2024,Webcam,Accessories,2,3173.18,0,Net Banking,shipped
+1538,Dinesh Nair,dinesh.nair@yahoo.com,98587 42267,Mumbai,19/03/2024,Headphones,Accessories,1,Rs. 2304,0%,Upi,Delivered
+1539,Farah Babu,farah.babu@yahoo.com,9452474024,Chennai,10.11.2024,Headphones,Accessories,1,2715.78,0,UPI,  Cancelled 
+1540,Vijay Anand,vijay.anand1@hotmail.com,9087337530,HYDERABAD,,Monitor,Electronics,1,"12,799.03",10%,CreditCard,shipped
+1541,Prakash Gupta,prakash.gupta@hotmail.com,9573708281,Chennai,03-May-24,Keyboard,  Accessories ,1,1432.78,5,net banking,Cancelled
+1542,Anita Roy,anita.roy@gmail.com,9494453070,Hyderabad,05-May-24,Headphones,Accessories,1,2510.04,0,UPI,Returned
+1543,Dinesh Ali,DINESH.ALI@OUTLOOK.COM,9822114772,  Delhi ,07-10-2024,Laptop,Electronics,2,nan,0,Credit Card,Delivered
+1544,Vijay Roy ,vijay.roy@outlook,9957318,  Madurai ,15.07.2024,Keyboard,Accessories,2,1354.79,15,net banking,CANCELLED
+1545,Farah  Sharma,farah.sharma@gmail.com,9065667570,Coimbatore,2024-09-16,Tablet,  Electronics ,1,23007.85,15,Upi,Delivered
+1546,Suresh Ali,suresh.ali23@yahoo.com,9423889068,  Hyderabad ,2024/09/24,Mouse,  Accessories ,None,804.01,0%,Credit Card,Delivered
+1547,Ajay Gupta,ajay.gupta@hotmail.com,+91-9287095799,chennai,24-03-2024,nan,accessories,1,784.23,0,CashonDelivery,Delivered
+1548,VIJAY VERMA,VIJAY.VERMA@GMAIL.COM,91633-67654,Mumbai,2024-10-26,Monitor,Electronics,1,11217.51,5%,gpay/upi,Cancelled
+1549,Ayesha Pillai,AYESHA.PILLAI23@HOTMAIL.COM,93869 16700,Hyderabad ,10-06-2025,Webcam,Accessories,1,"₹3,111",0,CashonDelivery,delivered
+1550,Anita Roy,anita.roy@hotmail.com,9985526432,Bangalore,2025-06-21,Monitor,Electronics,1,"₹12,140",0,DEBIT CARD,Delivered 
+1551,  Arun Devi ,arun.devi@gmail.com,9578025123,chennai,2024-04-09,Mouse,Accessories,1,782.5,0,Cash on Delivery,Delivered
+1552,  Karthik Gupta ,karthik.gupta1@gmail.com,+91-9963838722,Mumbai,2025-01-18,Laptop,Electronics,1,51201.97,0%,None,  Cancelled 
+1553,  Swathi Patel ,swathi.patel23@hotmail.com,+91-9560089674,Pune ,None,Webcam,Accessories,1,3334.69,5,Net Banking,DELIVERED
+1554,Ayesha Rao,ayesha.rao1@yahoo.com,+91-9952713783,Chennai,07-Dec-24,Speaker,Accessories,1,4061.81,10,N/A,Delivered
+1555,prakash pillai,prakash.pillai1@outlook.com,9554459911,  Chennai ,21-May-25,Monitor,Electronics,1,12207.25,10,upi,Delivered 
+1556,Ravi Menon,ravi.menon1@gmail.com,9377800699,Hyderabad,2024-03-30,Keyboard,ACCESSORIES,5,Rs. 1584,-,UPI,Shipped
+1557,Arun Devi,ARUN.DEVI1@HOTMAIL.COM,9760730206,Delhi,2025-03-30,Speaker,Accessories,1,4706.06,0,U.P.I,SHIPPED
+1558,imran menon,imran.menon@yahoo.com,9280528,Delhi,10-Feb-24,Tablet,Electronics,1,21550.89,5,UPI,Shipped
+1559,  Sneha Gupta ,SNEHA.GUPTA1@YAHOO.COM,9145563020,Chennai,2024-02-23,  Router ,Office,-,"3,065.53",nan,UPI,Delivered
+1560,NANDINI DEVI,nandini.devi@hotmail.com,93428 56565,  Bangalore ,May 27 2025,Laptop,Electronics,1,nan,0%,UPI,Shipped
+1561,  Meena Pillai ,MEENA.PILLAI@OUTLOOK.COM,9823787183,  Bangalore ,2024-02-16,Mouse,Accessories,1,817.02,10,UPI,Delivered
+1562,  Suresh Verma ,suresh.verma1@hotmail.com,9757809646,Bangalore,13/06/2025,Mouse,Accessories,1,798.35,0%,CreditCard,  Shipped 
+1563,Null,nisha.menon@hotmail.com,+91-9352547168,MUMBAI,05/02/2024,Mouse,Accessories,2,-,20,UPI,shipped
+1564,Suresh Sharma,suresh.sharma1@yahoo.com,99126 65597,BANGALORE,2024-12-27,Mouse,Accessories,3,797.97,10,Credit Card,N/A
+1565,Arun Babu,arun.babu@hotmail.com,9652962561,  Pune ,04-11-2024,  Monitor ,  Electronics ,1,13060.36,10,Net Banking,Delivered
+1566,Ajay Anand,N/A,9519259598,CHENNAI,nan,,accessories,2,₹800,20,Credit Card,Delivered
+1567,Karthik Nair,karthik.nair@outlook.com,93881 17037,Kolkata,2024-04-30,Keyboard,Accessories,1,1637.41,0,UPI,Pending
+1568,Ravi Sharma,N/A,9523467413,DELHI,2024-10-21,Keyboard,Accessories,2,1397.19,5,credit card,Delivered
+1569,DEEPA DAS,DEEPA.DAS@YAHOO.COM,9827291492,nan,25/06/2025,Keyboard,Accessories,1,1591.82,10,Net Banking,Delivered
+1570,Vijay Nair,vijay.nair@outlook.com,+91-9091811216,Hyderabad,Oct 13 2024,Webcam,Accessories,1,3271.35,0,NetBanking,Delivered
+1571,Vijay  Kumar,vijay.kumar23@hotmail.com,9044249231,Kochi,May 08 2024,Keyboard,Accessories,1,1497.49,20%,UPI,Pending
+1572,Lakshmi Kumar,lakshmi.kumar@yahoo.com,9212907558,Delhi,2024-10-26,Mouse,Accessories,1,752.15,0,UPI,Delivered
+1573,  Farah Iyer ,farah.iyer23@gmail.com,9936617056,Bangalore,16-02-2025,Keyboard,accessories,2,1376.77,0,Cash on Delivery,Delivered
+1574,Arun Devi,None,97607 30206,Delhi,2024-02-15,Keyboard,Accessories,1,1637.62,0,CreditCard,Delivered
+1575,Sneha Reddy ,sneha.reddy@outlook.com,nan,Chennai,Apr 12 2025,mouse,Accessories,1,₹735,10,cash on delivery,pending
+1576,Kavya Raj,kavya.raj23@outlook.com,98603 67491,Coimbatore,2024/02/02,Speaker,Accessories,1,Rs. 4059,N/A,Debit Card,Delivered 
+1577,farah babu,FARAH.BABU@HOTMAIL.COM,+91-9771444405,Hyderabad,2024-04-06,Speaker,Accessories,1,"₹4,201",0,cash on delivery,Delivered
+1578,Anita Rao,anita.rao@outlook.com,9840167814,Bangalore,2024/07/18,Keyboard,Accessories,2,"₹1,440",0,gpay/upi,pending
+1579,Anita  Verma,anita.verma@yahoo.com,9964281173,bangalore,2025-05-06,Keyboard ,Accessories,,1391.24,0%,NET BANKING,Delivered
+1580,Arun Verma,ARUN.VERMA@HOTMAIL.COM,+91-9596357062,BANGALORE,15-05-2025,Tablet,Electronics,1,19941.06,10,credit card,Cancelled
+1581,  Sneha Verma ,SNEHA.VERMA23@OUTLOOK.COM,9765441579,Coimbatore,2024-01-02,Keyboard,Accessories,1,"1,358.84",20,CashonDelivery,  Delivered 
+1582,Divya Roy,divya.roy@outlook.com,95896 41182,  Delhi ,20-11-2024,Mouse,Accessories,1,814.13,20,Cash on Delivery,delivered
+1583,arun ali,arun.ali23@yahoo.com,+91-9105638762,Chennai,2025/01/18,Monitor,Electronics,1,11362.52,0%,Credit Card,  Pending 
+1584,Rohit Pillai,rohit.pillai@outlook.com,93984-32518,Kochi,13-Jan-25,PRINTER,  Office ,1,8550.56,10%,CashonDelivery,Cancelled
+1585,lakshmi menon,lakshmi.menon23@gmail.com,9301069960,Delhi,2024-11-03,Printer,Office,5,9169.37,N/A,DebitCard,Delivered
+1586,Suresh Gupta,N/A,90903-03786,Hyderabad,2025-01-03,Router,Office,1,3002.96,5,credit card,DELIVERED
+1587,Divya Verma,DIVYA.VERMA@HOTMAIL.COM,9328168585,BANGALORE,2025-02-11,HEADPHONES,Accessories,2,2372.12,0,Credit Card,delivered
+1588,LAKSHMI KUMAR,lakshmi.kumar@yahoo.com,9212907558,Delhi,2024-11-11,Keyboard,Accessories,2,1619.1,0,upi,Delivered
+1589,Ajay Nair,ajay.nair23@hotmail.com,9000456372,Chennai,2024-12-25,Speaker,Accessories,1,4535.12,0,upi,Returned
+1590,arun babu,arun.babu@hotmail.com,9652962561,PUNE,2024-11-10,Mouse,Accessories,1,772.26,0,Credit Card,Cancelled
+1591,Imran Ali,imran.ali@outlook.com,9697631721,Mumbai,30-Nov-24,WEBCAM,Accessories,4,3340.01,0,Net Banking,Cancelled
+1592,Arun Ali,arun.ali23@yahoo.com,9105638762,  Chennai ,11/12/2024,Keyboard,Accessories,3,1438.18,5%,N/A,Delivered
+1593,  Anita Roy ,anita.roy@gmail.com,9086134680,Kochi,2024-11-03,  Mouse ,Accessories,2,784.75,20,nan,PENDING
+1594,  Suresh Anand ,suresh.anand@hotmail.com,9984342407,Bangalore,27.04.2025,  Laptop ,NULL,1,57228.58,20,Upi,N/A
+1595,Arun Babu,arun.babu@@hotmail.com,9652962561,Pune,25-08-2024,Keyboard,Accessories,4,1468.52,5,UPI,  Delivered 
+1596,Prakash Rao,prakash.rao1@yahoo.com,94523 12854,Chennai,22-03-2025,keyboard,Accessories,2,1490.11,15,UPI,Delivered
+1597,Nandini Devi,NANDINI.DEVI@HOTMAIL.COM,9342856565,nan,03-01-2024,Mouse ,Accessories,N/A,722.54,10,Credit Card,Delivered
+1598,Imran Reddy,imran.reddy@gmail.com,984874211,Chennai,18-06-2025,Mouse,Accessories,1,809.5,0,UPI,Cancelled
+1599,Sanjay Reddy,,94178 74851,Bangalore,2024-12-11,Monitor,Electronics,1,"₹11,173",10,Cash on Delivery,Delivered
+1600,  Arun Krishnan ,arun.krishnan@gmail.com,9336986730,Chennai,26.11.2024,  Router ,Office,2,2617.05,5,credit card,Pending
+1601,Swathi Roy,swathi.roy1@yahoo.com,+91-9364567384,Chennai,2025/03/15,Keyboard,Accessories,1,"1,532.95",0,upi,Delivered
+1602,-,gokul.sharma23@gmail.con,9921495927,Chennai,31/05/2024,Keyboard,Accessories,2,"1,428.24",0%,UPI,
+1603,  Swathi Nair ,swathi.nair@outlook.com,9657744287,Chennai,20/10/2024,Printer,Office,1,"8,376.13",0,-,Delivered
+1604,Prakash Devi ,prakash.devi@hotmail.com,9640047310,  Madurai ,2024-09-13,Laptop,Electronics,1,58269.43,20,UPI,Returned
+1605,Priya Patel,priya.patel@hotmail.com,NULL,Chennai,nan,Keyboard,Accessories,NULL,1476.74,0,UPI,Delivered
+1606,Imran Roy,IMRAN.ROY23@OUTLOOK.COM,9005112772,Chennai,16/05/2024,  Headphones ,Accessories,one,2272.01,0,nan,Delivered
+1607,sanjay menon,sanjay.menon@outlook.com,9713359818,Coimbatore,2025-06-21,Printer,Office,1,Rs. 9155,nan,-,DELIVERED
+1608,Meena Devi,meena.devi23@yahoo.com,97102439,  Chennai ,20/10/2024,Tablet,Electronics,1,23631.7,10%,debit card,Delivered
+1609,Divya Pillai,divya.pillai@outlook.com,9199954139,Kochi,2024-04-13,  Mouse ,Accessories,1,788.5,10,Net Banking,Pending
+1610,  Priya Singh ,priya.singh23@yahoo.com,9318642081,Bangalore,2024-10-07,Mouse,Accessories,1,807/-,10,Debit Card,N/A
+1611,arun verma,arun.verma@hotmail.com,9596357062,bangalore,2025-06-24,Webcam,Accessories,1,3100.26,15,Credit Card,Delivered
+1612,Vijay Nair,vijay.nair@outlook.com,+91-9091811216,Hyderabad,Oct 13 2024,Webcam,Accessories,1,3271.35,0,NetBanking,Delivered
+1613,Vijay Reddy,vijay.reddy@hotmail.com,9129541338,Mumbai,09-Apr-25,Webcam ,Accessories,2,3404.87,5,UPI,Delivered
+1614,  Gokul Sharma ,gokul.sharma23@gmail.com,9921495927,Chennai,Sep 08 2024,Monitor,  Electronics ,one,11796.02,10,CASH ON DELIVERY,Delivered
+1615,Suresh  Patel,N/A,91579 76971,Mumbai,19/05/2024,None,Accessories,1,728.34,10,DEBIT CARD,  Delivered 
+1616,arun sharma,arun.sharma1@hotmail.com,9688872864,nan,17/05/2025,Router,Office,1,2542.13,0,UPI,Delivered
+1617,Imran Roy,imran.roy23@outlook.com,9005112772,Chennai,NULL,Mouse,Accessories,1,805.4,5,UPI,Delivered
+1618,Ajay Menon,ajay.menon1@gmail.com,9382144229,Bangalore,05.11.2024,Monitor,Electronics,1,11879.86,5,Credit Card,Cancelled
+1619,SWATHI NAIR,swathi.nair@outlook.com,9657744287,Chennai,2025-03-09,Headphones,accessories,2,2344.93,0,gpay/upi,shipped
+1620,Farah Iyer,farah.iyer23@gmail.com,9936617056,Bangalore,2025-02-09,Monitor,Electronics,None,13122.28,-,gpay/upi,  Delivered 
+1621,Imran Rao,imran.rao1@yahoo.com,-,Chennai,2024-07-21,Keyboard,Accessories,1,1596.69,0%,Upi,Shipped
+1622,Gokul Nair,GOKUL.NAIR1@YAHOO.COM,9228022758,Chennai,Feb 11 2024,Speaker,Accessories,4,4761.3,15,NULL,Delivered
+1623,Ravi Menon,RAVI.MENON1@GMAIL.COM,NULL,Chennai,30-05-2024,Keyboard,ACCESSORIES,2,1428.4,5,upi,Returned
+1624,SURESH REDDY,suresh.reddy1@gmail.com,9402525247,Chennai,11-Mar-24,mouse,Accessories,5,740.66,5,Cash on Delivery,DELIVERED
+1625,Ayesha Iyer,ayesha.iyer23@outlook.com,+91-9387572470,CHENNAI,2025-01-10,Webcam,Accessories,2,3386.64,10,debit card,Cancelled
+1626,Lakshmi Gupta,lakshmi.gupta@outlook.com,+91-9716303737,Bangalore,13-04-2024,Headphones,Accessories,3,"2,418.06",-10,CASH ON DELIVERY,Delivered
+1627,suresh anand,suresh.anand@hotmail.com,9984342407,Bangalore,May 01 2024,Headphones,Accessories,1,2528.47,10,Cash on Delivery,Delivered
+1628,Nandini Menon ,nandini.menon@gmail.com,96270-81878,  Hyderabad ,2025-05-04,Mouse,ACCESSORIES,1,734.53,5,credit card,Delivered
+1629,Swathi Anand,swathi.anand23@@hotmail.com,9045424956,Pune,2024/11/20,Monitor,Electronics,1,"12,207.20",15,CreditCard,Delivered
+1630,Revathi Krishnan,revathi.krishnan@hotmail.com,9224036414,Chennai,30-Aug-24,Router,Office,1,2674.22,20,gpay/upi,pending
+1631,Deepa Anand,N/A,98467220,Chennai,12/05/2024,Headphones,Accessories,1,nan,10,DebitCard,Delivered
+1632,Imran Anand,imran.anand1@hotmail.com,95655-99598,  Bangalore ,06-Jun-24,Tablet,Electronics,1,23229.77,0%,UPI,  Delivered 
+1633,Anita Rao,ANITA.RAO@OUTLOOK.COM,9840167,Bangalore,2024-10-03,Keyboard,Accessories,2,1372.87,0%,CREDIT CARD,delivered
+1634,Deepa Verma,DEEPA.VERMA@HOTMAIL.COM,9488803671,Hyderabad,2025-03-14,Mouse,Accessories,2,738.14,0,UPI,Delivered
+1635,Swathi Sharma,swathi.sharma23@hotmail.com,09352199928,Kochi,2025-02-02,Mouse,Accessories,1,₹771,5,Net Banking,Pending
+1636,Anita Sharma,anita.sharma@outlook.com,NULL,Mumbai,27/06/2024,Keyboard,Accessories,,1524/-,0%,Credit Card,Delivered
+1637,Anita Babu,anita.babu@yahoo.com,9264460826,Kochi,Mar 08 2025,Mouse ,Accessories,1,763.61,0,credit card,Delivered
+1638,AJAY ANAND,ajay.anand1@outlook.com,9519259598,Chennai,2024-01-30,Router,Office,2,3061.31,20,credit card,  Delivered 
+1639,Swathi Pillai,nan,93292 47563,Mumbai,27/10/2024,keyboard,Accessories,2,Rs. 1506,0%,DEBIT CARD,Pending
+1640,VIJAY VERMA,vijay.verma@gmail.com,9163367654,Mumbai,28-05-2024,Speaker,Accessories,1,4088.48,5,UPI,Pending
+1641,Arun Devi,arun.devi@gmail.com,9578025123,Chennai,2025-05-15,Keyboard,Accessories,2,1495.12,15,UPI,  Delivered 
+1642,Sneha Verma,sneha.verma23@outlook.com,+91-9765441579,Coimbatore,31/12/2024,Keyboard,Accessories,2,"1,550.95",20%,UPI,Delivered
+1643,Rohit Kumar,rohit.kumar@gmail.com,91094 87469,CHENNAI,2024-09-18,Mouse,Accessories,1,790.78,0,Net Banking,PENDING
+1644,FARAH SHARMA,FARAH.SHARMA@GMAIL.COM,90656 67570,Coimbatore,2024-05-21,Keyboard,Accessories,2,1463.87,10%,CREDIT CARD,Delivered 
+1645,PRIYA IYER,priya.iyer23@outlook.com,95566 17694,DELHI,May 30 2025,  Headphones ,Accessories ,3,2648.14,0,UPI,DELIVERED
+1646,Vijay Roy,vijay.roy@outlook.com,9957318127,Madurai,2025/06/20,Monitor,Electronics,1,13194.22,10,credit card,shipped
+1647,Arun Devi,arun.devi@gmail.com,9578025123,  Chennai ,2024-09-19,Keyboard,Accessories,2,N/A,10%,Upi,DELIVERED
+1648,Harish Raj,harish.raj1@yahoo.com,9503969410,Kochi,2024-12-14,-,Electronics,1,21779.28,0,,Delivered
+1649,Divya Babu,divya.babu1@yahoo.com,09335139441,Mumbai,2024-04-28,Webcam,ACCESSORIES,-,"₹3,179",0,U.P.I,delivered
+1650,  Manoj Devi ,manoj.devi23@hotmail.com,9704188817,Chennai,None,Headphones,Accessories,1,2490.64,20,NET BANKING,Cancelled
+1651,Naveen Devi,naveen.devi1@outlook.com,N/A,BANGALORE,Jun 07 2025,Printer,Office,3,8413.99,15,gpay/upi,Delivered
+1652,DEEPA DAS,deepa.das@yahoo.com,98272-91492,Mumbai,14/09/2024,Mouse,Accessories,3,871.95,20,CreditCard,  Delivered 
+1653,Dinesh Gupta,dinesh.gupta1@yahoo.com,9373078324,-,2024-03-28,Headphones,Accessories,1,"2,559.71",None,Cash on Delivery,Delivered
+1654,Sneha Verma,sneha.verma23@outlook.com,+91-9765441579,Coimbatore,05/06/2024,  Headphones ,Accessories,2,2489.86,10%,UPI,Delivered
+1655,Ayesha Krishnan,ayesha.krishnan@yahoo.com,+91-9752764464,MUMBAI,26/06/2025,Monitor,Electronics,1,12134/-,5,U.P.I,delivered
+1656,  Priya Patel ,N/A,95802 80444,MADURAI,29/07/2024,Keyboard,Accessories ,5,Rs. 1463,0,UPI,PENDING
+1657,nisha verma,nisha.verma@yahoo.com,9561035185,Bangalore,Jun 17 2024,  Laptop ,Electronics,2,57786.6,5,CREDIT CARD,Shipped
+1658,Kavya Iyer,kavya.iyer1@yahoo.com,9466589,Pune,2024-04-19,Speaker,Accessories,4,"₹4,825",15%,,Delivered
+1659,Divya Ali,divya.ali@gmail.com,09944701088,mumbai,2024-07-11,Headphones,Accessories,1,2590.71,15%,DEBIT CARD,Delivered
+1660,Divya Babu,divya.babu1@yahoo.com,9335139441,  Mumbai ,N/A,Speaker,Accessories,1,4799.16,15,CREDIT CARD,Pending
+1661,Manoj Nair,MANOJ.NAIR@YAHOO.COM,9192744441,Chennai,24-11-2024,Monitor,Electronics,1,13000.23,0,CASH ON DELIVERY,Pending 
+1662,swathi menon,swathi.menon23@yahoo.com,+91-9955933280,Kochi,20-Jun-25,Keyboard,Accessories,0,1399.92,-,Net Banking,Pending
+1663,Ravi Devi,ravi.devi1@gmail.com,95490 30016,Delhi,2024/11/05,Mouse,Accessories,1,847.3,NULL,Debit Card,Shipped
+1664,Deepa Anand,deepa.anand1@gmail.com,9846722076,chennai,28-09-2024,tablet,Electronics,1,Rs. 21410,10,CREDIT CARD,Delivered
+1665,Arun Devi,arun.devi1@hotmail.com,9760730206,delhi,2024-06-16,Webcam,Accessories,2,3294.57,5,CREDIT CARD,RETURNED
+1666,-,anita.verma@yahoo.com,09964281173,NULL,16/06/2025,Mouse,ACCESSORIES,1,None,-,CASH ON DELIVERY,Pending
+1667,Dinesh Gupta,dinesh.gupta1@yahoo.com,9373078324,Mumbai,NULL,Mouse,ACCESSORIES,5,813.37,0,CreditCard,Delivered
+1668,Vijay Menon,vijay.menon23@gmail.com,9974080479,Chennai,24/02/2025,Keyboard,Accessories,2,1379.5,None,Credit Card,Delivered
+1669,Sanjay Patel,sanjay.patel23@yahoo.com,91902-68310,Delhi,2024-04-19,Keyboard,Accessories,2,1598.99,0%,UPI,DELIVERED
+1670,Anita Rao,anita.rao@outlook.com,9840167814,bangalore,03/10/2024,Keyboard,,0,1377.35,10,Credit Card,-
+1671,Sanjay Reddy,sanjay.reddy@outlook.con,9417874851,Bangalore,2024-04-19,mouse,Accessories,1,728.75,nan,CREDIT CARD,  Delivered 
+1672,Nandini Patel,nandini.patel@gmail.com,98115-06454,Chennai,Dec 11 2024,tablet,Electronics,1,"22,797.89",20%,CashonDelivery,pending
+1673,nandini patel,nandini.patel23@yahoo.com,99236-15461,  Bangalore ,11-Sep-24,Headphones,  Accessories ,5,2592.16,0,Debit Card,Delivered
+1674,SWATHI GUPTA,swathi.gupta23@gmail.com,92165 37265,delhi,2024/08/18,  Mouse ,Accessories,1,833.56,15%,Credit Card,Shipped
+1675,  Nandini Sharma ,nandini.sharma@gmail.com,99838 80306,delhi,,Mouse,Accessories,N/A,728.51,10,credit card,Returned
+1676,Gokul Sharma,gokul.sharma1@hotmail.com,98051 92954,Madurai,Apr 18 2024,Mouse,Accessories,1,744.01,5,cash on delivery,Delivered
+1677,Karthik Reddy ,karthik.reddy@gmail.com,95863 68372,Chennai,2024/12/29,Speaker,Accessories,2,"₹4,741",5%,UPI,Delivered
+1678,Kavya Patel,KAVYA.PATEL@OUTLOOK.COM,95344 76163,Hyderabad,2024-03-19,Mouse,accessories,1,723.51,0,UPI,Cancelled
+1679,farah menon,FARAH.MENON23@OUTLOOK.COM,9232812961,Mumbai ,Apr 30 2024,Speaker,Accessories,1,"4,474.52",0,UPI,PENDING
+1680,Sanjay Reddy,sanjay.reddy@outlook.com,9417874851,Bangalore,2024-04-10,Printer,Office,2,0,0%,Credit Card,Pending
+1681,Sneha Devi,sneha.devi23@gmail.com,9907545979,Hyderabad,2024-10-31,nan,Accessories,2,4537.18,15,UPI,Delivered
+1682,Karthik  Kumar,karthik.kumar23@hotmail.com,9053323099,  Kolkata ,29/12/2024,  Laptop ,,1,55348.61,5,Upi,Delivered
+1683,LAKSHMI KUMAR,LAKSHMI.KUMAR@YAHOO.COM,9212907558,Delhi,27/02/2024,MOUSE,Accessories,4,838.9,5,credit card,Pending
+1684,Meena Devi,meena.devi1@hotmail.com,93900 18054,Kolkata,2024/03/13,Mouse,Accessories,1,787.04,5,NET BANKING,delivered
+1685,Rohit Reddy,ROHIT.REDDY@GMAIL.COM,92174-35224,Kolkata,28.05.2024,Laptop,Electronics,1,51907/-,20,gpay/upi,  Delivered 
+1686,Dinesh Ali,dinesh.ali@outlook.com,9822114772,Delhi,18/05/2025,Router,Office,4,Rs. 3008,0%,Debit Card,Delivered
+1687,manoj nair,manoj.nair@yahoo.com,+91-9192744441,CHENNAI,05/03/2025,Tablet,Electronics,two,20523.03,0,Upi,-
+1688,  Sneha Devi ,NULL,+91-9907545979,Hyderabad,2024-05-23,  Monitor ,Electronics,1,"10,960.36",10,Cash on Delivery,PENDING
+1689,Farah Anand,nan,9503635642,Chennai,2024-11-15,Mouse,Accessories,3,791.22,10%,credit card,Shipped
+1690,  Manoj Nair ,manoj.nair23@gmail.com,+91-9932595710,Hyderabad,12/10/2024,Router,Office,1,"₹2,684",15,Credit Card,DELIVERED
+1691,Anita Rao,anita.rao@outlook.com,9840167814,Bangalore,2024/07/18,Keyboard,Accessories,2,"₹1,440",0,gpay/upi,pending
+1692,Anita Nair,ANITA.NAIR@GMAIL.COM,9408727065,Chennai,2024-08-13,Webcam,Accessories,2,3485.22,,DebitCard,Shipped
+1693,Vijay Roy,vijay.roy23@yahoo.com,9692430751,  Hyderabad ,2024-10-12,Monitor,Electronics,1,11336.72,0%,DebitCard,Pending
+1694,Ayesha Anand,ayesha.anand@yahoo.com,+91-9191931809,Chennai,2024-06-27,Mouse,Accessories,1,821.01,0,UPI,delivered
+1695,Nandini Menon,NANDINI.MENON@GMAIL.COM,96270-81878,Hyderabad,2024-04-19,Headphones,Accessories,1,N/A,0,DEBIT CARD,Returned
+1696,Kavya Raj,kavya.raj23@@outlook.com,9860367491,Coimbatore,Dec 23 2024,Router,Office,,2617.97,15,UPI,Delivered
+1697,Naveen Sharma,naveen.sharma1@hotmail.com,+91-9102019733,Delhi,2024-05-16,  Printer ,Office,2,7838.13,0%,U.P.I,Cancelled
+1698,AJAY PATEL,AJAY.PATEL23@YAHOO.COM,9536197238,mumbai,12.03.2025,  Monitor ,Electronics,1,"13,176.96",20%,Credit Card,Cancelled
+1699,anita roy,anita.roy@hotmail.com,9985526432,Bangalore,2024-09-19,Headphones,Accessories,1,2444.21,,Debit Card,Delivered
+1700,  Divya Roy ,divya.roy@outlook.com,9589641182,Delhi,2024-12-02,Speaker,Accessories,2,4864.26,10%,CashonDelivery,Returned
+1701,Lakshmi Sharma,LAKSHMI.SHARMA1@GMAIL.COM,9842572396,nan,11/05/2025,Laptop,Electronics,2,50627.73,0,debit card,Delivered
+1702,Kavya Iyer,kavya.iyer1@yahoo.com,9466589120,pune,03/10/2024,Router,Office,1,2799.82,15,U.P.I,Delivered
+1703,Revathi Gupta,N/A,9056440212,PUNE,2024-11-29,Keyboard,Accessories,2,1415.18,nan,Credit Card,Delivered
+1704,Ajay  Gupta,ajay.gupta@hotmail.com,9287095799,Chennai,nan,Laptop,Electronics,1,59278.3,0,DEBIT CARD,Delivered
+1705,Gokul  Sharma,gokul.sharma1@hotmail.com,98051 92954,Madurai,2024-07-23,Mouse,Accessories,two,Rs. 758,5,Debit Card,Cancelled
+1706,LAKSHMI ALI,lakshmi.ali23@outlook.com,9114313744,None,2024-10-11,MONITOR,Electronics,,13150.51,0,Credit Card,Pending
+1707,Revathi Sharma,REVATHI.SHARMA1@GMAIL.COM,96117 57453,Kolkata,2024-12-04,Router,Office,1,3075.66,10%,UPI,Delivered
+1708,Rohit Das,rohit.das@yahoo.com,9974324030,Chennai,17/03/2025,Mouse,Accessories,1,766.53,,UPI,Shipped
+1709,Suresh Verma,suresh.verma@gmail.com,09565720351,  Delhi ,03-Jul-24,webcam,  Accessories ,1,3301.49,0,gpay/upi,Delivered
+1710,Deepa Verma ,deepa.verma@hotmail.com,948880367,  Hyderabad ,2025-01-26,Headphones,Accessories,1,2733.84,10,upi,Pending
+1711,Sanjay Babu,sanjay.babu@outlook.com,9335168815,Chennai,27/03/2024,Speaker,Accessories,-,4548.19,0%,NULL,Delivered
+1712,  Priya Singh ,-,9318642081,BANGALORE,2024-11-02,Keyboard,Accessories,1,1567.72,10%,UPI,Shipped
+1713,Ajay Gupta,ajay.gupta@hotmail.com,9287095799,Chennai,30/09/2024,Mouse,Accessories,two,842.69,0,UPI,  Delivered 
+1714,Anita Roy,anita.roy@gmail.com,94944 53070,Hyderabad,09-Sep-24,Monitor,Electronics,1,12779.0,10,Cash on Delivery,Cancelled
+1715,Arun Krishnan,arun.krishnan@gmail.com,93369-86730,Chennai,May 24 2025,Tablet,Electronics,1,23689.72,20,UPI,Delivered
+1716,Dinesh Nair,dinesh.nair1@yahoo.com,9268687035,Chennai,2024-12-22,Webcam,Accessories,1,2996.22,0%,DebitCard,delivered
+1717,Revathi  Devi,-,9709592038,Chennai,09.04.2025,Webcam,Accessories,NULL,3055.07,0,U.P.I,Delivered
+1718,ROHIT IYER,rohit.iyer1@outlook.com,9918287122,Bangalore,N/A,Speaker,Accessories,2,4125.27,0%,Credit Card,  Returned 
+1719,Arun Pillai,arun.pillai@yahoo.com,93042 95770,pune,2024-02-08,SPEAKER,Accessories,1,nan,0,Credit Card,delivered
+1720,Divya Verma ,divya.verma@hotmail.com,9328168585,Bangalore,2025-05-26,Monitor,Electronics ,1,11887.75,10%,Net Banking,Pending
+1721,DINESH GUPTA,dinesh.gupta1@hotmail.com,+91-9590538662,Chennai,Sep 24 2024,Webcam,Accessories,4,3092.94,5%,upi,Delivered
+1722,ajay singh,ajay.singh23@hotmail.com,9891353422,Chennai,Dec 27 2024,Laptop,Electronics,1,"₹58,869",20,upi,Cancelled 
+1723,  Ayesha Gupta ,ayesha.gupta1@hotmail.com,+91-9432308834,Chennai,10/12/2024,Mouse,Accessories,1,821.33,0,CreditCard,  Delivered 
+1724,Suresh Verma,suresh.verma1@hotmail.com,9757809646,Bangalore,08-11-2024,Mouse,Accessories,2,737.76,20,U.P.I,  Delivered 
+1725,Suresh Verma,suresh.verma1@hotmail.com,97578 09646,Bangalore,2024-11-29,Mouse ,Accessories,1,791.99,5,UPI,Shipped
+1726,Kavya Roy,kavya.roy@hotmail.com,9813425592,N/A,09-Dec-24,Webcam,Accessories,1,"2,927.58",0,U.P.I,Delivered
+1727,Karthik Kumar,karthik.kumar23@hotmail.com,90533-23099,KOLKATA,2024-10-24,  Mouse ,Accessories,4,848.04,5%,CASH ON DELIVERY,Delivered
+1728,Harish Pillai,HARISH.PILLAI@HOTMAIL.COM,+91-9536167781,Delhi,2024-07-10,Webcam,Accessories,1,Rs. 3397,0,credit card,Returned
+1729,Nandini Sharma,nandini.sharma@gmail.com,99838 80306,Delhi,May 16 2024,Laptop,  Electronics ,1,nan,15,Cash on Delivery,Shipped
+1730,  Arun Devi ,arun.devi@gmail.com,9578025123,chennai,2024-04-09,Mouse,Accessories,1,782.5,0,Cash on Delivery,Delivered
+1731,Rohit Devi,rohit.devi1@hotmail.com,9367650180,Chennai,26/02/2024,Webcam,Accessories,2,3155.12,5,UPI,Returned
+1732,Sneha Singh,sneha.singh1@yahoo.com,9987012365,Bangalore,Jun 09 2025,Speaker,  Accessories ,1,4167.05,15,upi,Delivered
+1733,Anita Nair,anita.nair@gmail.com,+91-9408727065,CHENNAI,May 06 2025,Speaker,Accessories,1,4122.96,15,net banking,Delivered
+1734,Pooja Pillai,pooja.pillai1@yahoo.com,9009412350,Hyderabad,2024-04-03,Router,Office,2,"2,540.05",10%,Credit Card,Cancelled
+1735,Prakash Pillai,prakash.pillai1@outlook.com,9554459911,  Chennai ,22-02-2025,MONITOR,  Electronics ,1,"12,622.00",0%,CashonDelivery,Delivered
+1736,Arun  Sharma,ARUN.SHARMA1@HOTMAIL.COM,N/A,  Mumbai ,2024-08-31,Speaker,Accessories,one,4663.41,0,UPI,Cancelled
+1737,Kavya Raj,kavya.raj23@outlook.com,9860367491,Coimbatore,2025-01-08,MOUSE,Accessories,2,833.92,15,Credit Card,Delivered
+1738,Ravi Menon,ravi.menon1@gmail.com,9846198,Chennai,2024-05-31,keyboard,Accessories,2,1373.61,-,UPI,Delivered
+1739,Harish Patel,None,9262183,  Pune ,25/02/2025,Router,Office,3,2578.13,10%,UPI,Shipped
+1740,Deepa Kumar,deepa.kumar@gmail.com,9401555315,CHENNAI,07/10/2024,Monitor,Electronics,2,N/A,N/A,UPI,Cancelled
+1741,Ajay Nair,NULL,9000456372,Chennai,28.03.2025,Monitor,ELECTRONICS,1,11802.49,15,DebitCard,delivered
+1742,Rohit Reddy,rohit.reddy@gmail.com,9217435224,Kolkata,2024-02-08,Mouse,ACCESSORIES,3,729.84,10%,upi,Returned
+1743,  Sanjay Menon ,SANJAY.MENON@OUTLOOK.COM,+91-9713359818,Coimbatore,12.04.2024,Tablet ,Electronics,1,Rs. 20550,0,Credit Card,  Pending 
+1744,Vijay Verma,vijay.verma@gmail.com,9163367654,Mumbai,2024-01-03,mouse,Accessories,3,₹870,10,credit card,Delivered
+1745,Dinesh Gupta,dinesh.gupta1@yahoo.com,93730 78324,Mumbai,03/03/2024,  Keyboard ,Accessories,1,1436.42,10,U.P.I,delivered
+1746,Anita Nair,ANITA.NAIR@YAHOO.COM,9874165392,Chennai,2024-10-01,Monitor,Electronics,1,12183.37,5,UPI,Delivered
+1747,Deepa Iyer,deepa.iyer23@gmail.com,+91-9170800391,Kolkata,2024-12-19,Speaker,Accessories,5,None,5,credit card,  Delivered 
+1748,Rohit  Raj,rohit.raj1@yahoo.com,NULL,,Aug 28 2024,Tablet,Electronics,1,20082.75,NULL,UPI,Delivered
+1749,NULL,ANITA.NAIR@HOTMAIL.COM,9425961652,Delhi,27-May-25,Router,Office,1,2842.2,15,UPI,Delivered
+1750,Revathi Sharma,revathi.sharma1@gmail.com,96117-57453,Kolkata,07-Mar-24,Mouse,Accessories,1,873.85,0,cash on delivery,Delivered
+1751,Divya Verma,divya.verma@hotmail.com,9328168585,Bangalore,15-Apr-24,MOUSE,Accessories,1,₹768,20,Credit Card,Delivered
+1752,Naveen Iyer,naveen.iyer@yahoo.com,09142646035,Chennai,2024/12/31,Mouse,Accessories,4,757.6,10,gpay/upi,Pending
+1753,Vijay Krishnan,vijay.krishnan23@hotmail.com,9320812459,Mumbai,2025/06/26,Tablet,Electronics,1,"19,860.58",10,UPI,delivered
+1754,KARTHIK REDDY,karthik.reddy@gmail.com,9586368372,Chennai,2024-11-30,Keyboard,Accessories,1,1620.4,10,UPI,  Pending 
+1755,Suresh Ali,suresh.ali23@yahoo.com,9423889068,Hyderabad,08-09-2024,Speaker,Accessories,nan,4566.48,0,,-
+1756,Karthik Anand,karthik.anand@outlook.com,9944311446,Bangalore,03/02/2024,Monitor,Electronics,2,Rs. 11250,0,Credit Card,Delivered
+1757,Sanjay  Nair,sanjay.nair@hotmail.com,96116 36452,Delhi,2024-09-16,Printer,Office,1,8518.11,5,U.P.I,Pending
+1758,Karthik Singh,nan,95673 92545,Chennai,2024-03-04,Tablet,Electronics,1,23866.37,N/A,credit card,Cancelled
+1759,Meena Gupta,meena.gupta1@yahoo.com,+91-9669540043,chennai,06/09/2024,Printer,  Office ,None,8164.69,0,-,
+1760,Pooja Nair,pooja.nair23@outlook.com,9438604233,Kochi,2024-10-07,Tablet,Electronics,1,21285.14,0,UPI,Pending
+1761,Pooja Pillai,POOJA.PILLAI1@YAHOO.COM,9009412350,Hyderabad,2024-10-19,Router,Office,2,2612.54,5,UPI,Cancelled
+1762,Dinesh Nair,dinesh.nair@yahoo.com,+91-9858742267,Mumbai,Feb 05 2024,Tablet,Electronics,1,22274.98,15,N/A,delivered
+1763,Nisha Reddy ,nisha.reddy23@hotmail.com,91686 43164,Delhi,25/06/2025,Mouse,ACCESSORIES,1,852.67,0,debit card,Cancelled
+1764,Ayesha  Gupta,AYESHA.GUPTA@YAHOO.COM,9720755455,bangalore,2024-07-11,Router,Office,1,2738.76,None,debit card,Returned
+1765,  Anita Singh ,anita.singh@yahoo.com,9840342502,  Delhi ,2025-06-20,Keyboard,Accessories,1,1432.41,20,CreditCard,Delivered
+1766,  Arun Verma ,arun.verma@hotmail.com,+91-9596357062,Bangalore,07-02-2024,speaker,Accessories,1,Rs. 4932,20,Cash on Delivery,Shipped
+1767,anita nair,anita.nair@gmail.com,9408727065,Chennai,2024-05-03,Mouse,Accessories,3,743.71,0,credit card,Delivered
+1768,Swathi Nair,SWATHI.NAIR@OUTLOOK.COM,9657744287,Chennai,2024-04-13,Laptop,Electronics,1,54692/-,15%,Debit Card,Delivered 
+1769,Rohit Raj,rohit.raj1@yahoo.com,9876575539,Chennai ,2024-04-13,MONITOR,Electronics,1,12510.07,0%,Cash on Delivery,Delivered
+1770,  Karthik Sharma ,karthik.sharma@outlook.com,96793 84930,Kolkata,2024-09-22,Tablet,None,1,NULL,10%,NET BANKING,Cancelled
+1771,Anita Rao,ANITA.RAO@OUTLOOK.COM,9840167814,Bangalore,May 20 2024,MOUSE,Accessories,5,733.83,0,UPI,Delivered
+1772,NULL,priya.gupta@yahoo.com,+91-9899042835,Chennai,2025-05-24,Monitor,Electronics,None,,10,Credit Card,PENDING
+1773,Karthik Gupta,karthik.gupta1@gmail.com,-,Mumbai,2024/08/05,Headphones,Accessories,1,None,,UPI,DELIVERED
+1774,nisha reddy,nisha.reddy23@hotmail.com,9168643164,Delhi,10.03.2025,Headphones,Accessories,1,2468.15,5,Debit Card,delivered
+1775,Ajay Krishnan,ajay.krishnan@hotmail.com,9751066331,Delhi,07/03/2024,Mouse,Accessories,1,766.51,0,Cash on Delivery,Delivered
+1776,Prakash Devi,prakash.devi@hotmail.com,9640047310,Madurai,2024/03/14,Monitor,Electronics,1,11662.95,5,Upi,Returned
+1777,Revathi Devi ,revathi.devi@hotmail.com,9709592038,Chennai,2024-10-10,Laptop,Electronics,2,54646.98,10,Credit Card,Delivered
+1778,Prakash Gupta,prakash.gupta@gmail.com,9910397267,Kochi,26-08-2024,keyboard,Accessories,2,"₹1,465",10,UPI,  Delivered 
+1779,ayesha rao,ayesha.rao1@yahoo.com,-,Pune,08/01/2025,WEBCAM,accessories,5,Rs. 3044,NULL,Cash on Delivery,  Delivered 
+1780,nan,swathi.nair@outlook.com,9657744287,Chennai ,09-Apr-24,Speaker,Accessories,1,"4,650.26",5,gpay/upi,Delivered
+1781,Suresh Babu,suresh.babu23@gmail.com,95050 21295,Kolkata,N/A,Keyboard,Accessories,,1484.72,0,Debit Card,Delivered
+1782,Imran Ali,imran.ali@outlook.com,+91-9386329645,HYDERABAD,2024-04-04,Speaker,Accessories,NULL,4542.44,10,Credit Card,Returned
+1783,Kavya Roy,kavya.roy1@gmail.com,9636309816,  Hyderabad ,2024-10-02,Monitor,Electronics,1,11505.99,nan,Cash on Delivery,  Delivered 
+1784,Ayesha Rao,ayesha.rao1@yahoo.com,9952713783,Chennai,2024/08/04,Monitor,  Electronics ,1,NULL,0,CreditCard,Delivered
+1785,  Nandini Patel ,nandini.patel@gmail.com,9811506454,Chennai,11-Dec-24,  Mouse ,accessories,2,824.87,5,CASH ON DELIVERY,Delivered
+1786,Sneha Singh,SNEHA.SINGH@GMAIL.COM,9648403467,Chennai,2024/02/15,Speaker,Accessories,1,4616/-,10%,Debit Card,delivered
+1787,Lakshmi Menon,lakshmi.menon23@gmail.com,9301069960,Delhi,Sep 09 2024,Speaker,Accessories,4,4651.83,-,DEBIT CARD,Pending
+1788,Imran Roy,imran.roy23@outlook.com,9005112772,  Chennai ,2024-08-15,Mouse,-,2,834.68,0,cash on delivery,Pending
+1789,Harish Krishnan,harish.krishnan23@hotmail.com,91069 62395,CHENNAI,2024/11/22,keyboard,Accessories,2,Rs. 1637,5%,UPI,Delivered
+1790,Anita Roy,anita.roy@hotmail.com,+91-9985526432,bangalore,Apr 09 2025,Router,Office,2,2929.97,NULL,Credit Card,Shipped
+1791,Imran Anand,imran.anand23@gmail.com,93735 73519,Pune,2025-02-06,Keyboard,Accessories,1,1639.95,NULL,Credit Card,Cancelled
+1792,Farah Babu,FARAH.BABU@HOTMAIL.COM,+91-9771444405,NULL,12-May-25,Laptop,Electronics,1,Rs. 60401,0%,Credit Card,  Pending 
+1793,  Ayesha Gupta ,ayesha.gupta1@hotmail.com,9432308834,CHENNAI,09-03-2025,Laptop,Electronics,1,60264.17,None,gpay/upi,  Delivered 
+1794,Revathi Reddy,revathi.reddy23@yahoo.com,9774956686,Chennai,2025/03/22,Router,Office,1,2933.7,N/A,UPI,delivered
+1795,arun ali,arun.ali23@yahoo.com,+91-9105638762,Chennai,04-Oct-24,Headphones,Accessories,1,"₹2,458",10,credit card,Delivered
+1796,Dinesh Rao,dinesh.rao@outlook.com,09173324279,,2024-04-04,Mouse,Accessories,2,734.4,15,UPI,  Delivered 
+1797,GOKUL GUPTA,gokul.gupta23@outlook.com,9640269417,Mumbai,2024-10-30,Keyboard,Accessories,1,1597.48,0,Cash on Delivery,Delivered
+1798,  Divya Babu ,divya.babu1@yahoo.com,9335139441,Mumbai,Sep 30 2024,Webcam,accessories,-,2971.31,5,U.P.I,RETURNED
+1799,DIVYA KRISHNAN,divya.krishnan1@yahoo.com,9567464629,  Mumbai ,22.01.2024,Laptop,Electronics,1,57906.11,20%,credit card,Delivered
+1800,Nandini Sharma,nandini.sharma@gmail.com,+91-9983880306,delhi,Jun 01 2025,Speaker,  Accessories ,1,Rs. 4910,5,UPI,Delivered
+1801,Farah Menon,farah.menon23@@outlook.com,9232812961,Mumbai,2025-06-25,Printer,OFFICE,1,7902.2,0%,gpay/upi,cancelled
+1802,Meena Pillai,meena.pillai@outlook.com,98237 87183,Bangalore,2024/07/27,Mouse,Accessories,1,863.47,0%,Net Banking,
+1803,Nandini Patel,nandini.patel@gmail.com,9811506454,  Chennai ,24.03.2025,Headphones,Accessories,3,"₹2,642",10%,UPI,Pending
+1804,Farah Babu,FARAH.BABU@HOTMAIL.COM,9771444405,Hyderabad,16/01/2024,Keyboard,Accessories,4,1648.7,5,Cash on Delivery,delivered
+1805,Deepa Anand,deepa.anand1@gmail.com,98467-22076,Chennai,09/02/2025,Speaker,Accessories,2,4929.51,,UPI,Delivered
+1806,Farah Babu,farah.babu@yahoo.com,9452474024,Chennai,2024-12-23,tablet,Electronics,1,23113.97,0,UPI,  Delivered 
+1807,Nandini Menon,nandini.menon1@yahoo.com,9601841386,Kochi,24-Jul-24,Laptop,Electronics,1,"51,688.61",10,credit card,Pending
+1808,Prakash Das,PRAKASH.DAS@OUTLOOK.COM,9718885061,Chennai,14/03/2025,Printer,Office,4,8597.59,15,net banking,Cancelled
+1809,Swathi Anand,swathi.anand23@hotmail.com,9045424956,Pune,09.01.2024,Keyboard,Accessories,2,1572.31,0,Credit Card,Delivered
+1810,Naveen Iyer,naveen.iyer@yahoo.com,+91-9142646035,Chennai,2024-07-03,tablet,Electronics,1,20424.08,0,U.P.I,Delivered
+1811,Farah Babu,farah.babu@hotmail.com,9771444405,Hyderabad,2025-01-12,Printer,-,1,8335.57,0%,UPI,Delivered
+1812,Sneha  Singh,sneha.singh1@yahoo.com,-,bangalore,2024-12-21,Laptop,Electronics,1,52277.78,15,Upi,Shipped
+1813,Rohit Iyer,ROHIT.IYER1@OUTLOOK.COM,None,Bangalore,18.01.2025,Headphones,Accessories,2,"₹2,417",5%,Net Banking,  Shipped 
+1814,Anita Babu,anita.babu@yahoo.com,9264460826,Kochi ,2024-05-14,Mouse,Accessories,2,₹840,0,None,Delivered
+1815,Farah Gupta,farah.gupta@hotmail.com,9088960115,Bangalore,11/09/2024,tablet,NULL,None,"23,247.54",5,U.P.I,Delivered
+1816,Sneha Reddy,sneha.reddy@outlook.com,9413981961,Chennai,N/A,Keyboard,Accessories,1,Rs. 1549,10,Upi,Delivered
+1817,  Sanjay Gupta ,SANJAY.GUPTA@YAHOO.COM,9171998149,Bangalore ,30-05-2024,Printer,Office,-2,9235.9,15%,upi,Shipped
+1818,Swathi Menon,swathi.menon23@yahoo.com,9955933280,Kochi,07-Apr-24,Speaker,  Accessories ,2,4912.15,10,DEBIT CARD,Delivered
+1819,Sanjay Reddy,sanjay.reddy@outlook.com,94178 74851,bangalore,nan,Headphones,Accessories,5,2483.67,20,Credit Card,Pending
+1820,Ajay Menon,-,9382144229,Bangalore,26-03-2024,Tablet,Electronics,1,20601.72,0%,gpay/upi,Delivered
+1821,  Swathi Roy ,swathi.roy1@yahoo.com,9364567384,Chennai,May 15 2025,Laptop,Electronics,1,Rs. 51871,15%,UPI,  Delivered 
+1822,Sneha Gupta,sneha.gupta23@gmail.com,+91-9653527095,Hyderabad,2024-08-07,Mouse,Accessories,2,825.87,20%,UPI,Delivered 
+1823,DEEPA DAS,DEEPA.DAS@YAHOO.COM,9827291492,nan,25/06/2025,Keyboard,Accessories,1,1591.82,10,Net Banking,Delivered
+1824,AYESHA ROY,ayesha.roy1@gmail.com,9977718659,Delhi,2024-12-04,Webcam,Accessories,2,3071/-,5,Cash on Delivery,  Cancelled 
+1825,  Sneha Verma ,sneha.verma23@outlook.com,9765441579,Coimbatore,2024-01-05,Mouse,Accessories,2,753.98,NULL,gpay/upi,Delivered
+1826,pooja das,pooja.das1@hotmail.com,09974641038,  Bangalore ,Mar 18 2024,Headphones,Accessories,3,2537.72,0,CASH ON DELIVERY,Pending
+1827,Sanjay Rao,sanjay.rao1@outlook.com,96433 59201,PUNE,10/06/2024,Laptop,Electronics,1,54745.09,5%,upi,Delivered
+1828,Imran Anand,imran.anand1@hotmail.com,9565599598,Bangalore,2025-03-10,Webcam,Accessories,3,3404.67,10,gpay/upi,Delivered
+1829,Gokul Gupta,gokul.gupta1@yahoo.com,96775 59768,MUMBAI,2024-09-12,Laptop,Electronics,1,55790.02,0,Debit Card,Delivered
+1830,Rohit Pillai,nan,,Kochi,09/11/2024,Mouse,Accessories,1,868.1,0%,Cash on Delivery,DELIVERED
+1831,Dinesh Nair,dinesh.nair@yahoo.com,98587 42267,Mumbai,2024-01-25,Mouse,Accessories,5,823.69,-,UPI,Delivered
+1832,Manoj Nair,NULL,9932595710,HYDERABAD,21.07.2024,Mouse,Accessories,1,788.95,0,Upi,Delivered
+1833,Farah Anand,farah.anand@outlook.com,9641698766,Madurai,20/02/2025,Headphones ,Accessories,2,2669.89,0,UPI,N/A
+1834,Ayesha Iyer,ayesha.iyer23@outlook.com,9387572470,Chennai,03/10/2024,Keyboard,  Accessories ,1,1632.44,0,Debit Card,Shipped
+1835,Rohit Anand,rohit.anand23@gmail.com,95907-85490,  Mumbai ,2025-05-28,Router,Office,-2,2640.76,10,UPI,Shipped
+1836,  Pooja Rao ,pooja.raogmail.com,9762802808,Chennai,2025/03/08,ROUTER,Office,2,2640.98,0,DebitCard,Delivered
+1837,VIJAY KRISHNAN,vijay.krishnan23@hotmail.com,9320812459,Mumbai,29/06/2024,Mouse,Accessories,1,759/-,5%,DEBIT CARD,Delivered
+1838,Priya Patel,priya.patel@yahoo.com,95802 80444,Madurai,NULL,Laptop,Electronics,1,56091.33,0%,Debit Card,None
+1839,Farah Nair,farah.nair@gmail.com,9269302456,mumbai,2024-11-03,Mouse,Accessories,1,804.86,0,Debit Card,Shipped
+1840,Nisha Rao,nisha.rao@hotmail.com,9639300837,Chennai,2024-01-13,Printer,Office,1,8159.11,15,gpay/upi,Pending
+1841,Dinesh Nair,dinesh.nair1@yahoo.com,9268687035,Chennai,04-Jun-25,Headphones,Accessories,1,Rs. 2661,10%,gpay/upi,Cancelled
+1842,Swathi Raj,swathi.raj1@yahoo.com,9235851509,CHENNAI,09-04-2024,Printer,Office ,1,9298.96,5,UPI,delivered
+1843,  Ayesha Roy ,AYESHA.ROY1@GMAIL.COM,99777 18659,Delhi,2024-12-07,Webcam,Accessories,1,3468.06,5%,NULL,Delivered
+1844,Divya Babu,divya.babu1@yahoo.com,09335139441,MUMBAI,2024-04-28,Webcam,ACCESSORIES,-,"₹3,179",0,U.P.I,delivered
+1845,imran rao,imran.rao1@yahoo.com,91901 56218,Chennai,2024-02-01,Monitor,Electronics,1,"13,185.81",0,U.P.I,Returned
+1846,Nisha  Reddy,nisha.reddy23@hotmail.com,9168643164,  Delhi ,Feb 16 2025,Speaker,Accessories,2,N/A,5%,Credit Card,Delivered
+1847,Arun Patel,ARUN.PATEL1@GMAIL.COM,98227-53893,Coimbatore,16.06.2024,Keyboard,accessories,1,1621.79,0,CashonDelivery,  Delivered 
+1848,  Imran Reddy ,IMRAN.REDDY@GMAIL.COM,9848742118,chennai,06.04.2024,Mouse,accessories,5,845.03,0,Credit Card,Delivered
+1849,IMRAN ROY,imran.roy@outlook.com,9754008958,DELHI,02/01/2024,monitor,Electronics,1,11685.92,0,Cash on Delivery,Cancelled
+1850,Anita Rao,anita.rao@outlook.com,+91-9840167814,Bangalore,2024-03-10,Speaker,Accessories,1,None,15%,NetBanking,delivered
+1851,farah babu,farah.babu@yahoo,,Chennai,2025/05/15,Mouse,Accessories,1,861.34,0,NetBanking,Cancelled
+1852,Suresh Patel,SURESH.PATEL@GMAIL.COM,9157976971,Mumbai,2025/05/18,Printer,Office,2,8024.64,0,upi,Cancelled
+1853,Naveen Sharma,naveen.sharma1@hotmail.com,9102019733,Delhi,Mar 22 2024,Mouse,Accessories,3,754.85,0,gpay/upi,DELIVERED
+1854,Swathi Kumar ,swathi.kumar@outlook.com,9352983840,coimbatore,Mar 24 2024,Keyboard,Accessories,1,1495.36,10,NET BANKING,  Cancelled 
+1855,Farah  Babu,farah.babu@yahoo.com,9452474024,Chennai,2025-04-02,speaker,ACCESSORIES,1,"4,263.07",0,Credit Card,Delivered
+1856,Revathi Pillai,revathi.pillai1@gmail.com,97751 42306,Kolkata,2024-10-11,Monitor,Electronics,1,13099.39,15,CashonDelivery,Shipped
+1857,Harish Krishnan,harish.krishnan23@hotmail.com,+91-9106962395,Chennai,2024-11-08,Webcam,Accessories,1,,5%,Upi,Delivered
+1858,Nisha Rao,nisha.rao@hotmail.com,9639300837,NULL,19/05/2025,Laptop,Electronics,1,50505.61,10,gpay/upi,  Delivered 
+1859,Ayesha Iyer,ayesha.iyer23@outlook.com,9387572470,CHENNAI,28/03/2024,Monitor,Electronics,1,"₹12,199",10,CreditCard,Delivered
+1860,Nandini Sharma,NULL,9983880306,Delhi,24.07.2024,Printer,office,2,"7,913.12",10,Credit Card,  Delivered 
+1861,Nisha Rao,nisha.rao@hotmail.com,9639300837,chennai,2025-03-06,Tablet,Electronics,1,19943.6,0%,CASH ON DELIVERY,  Delivered 
+1862,Sanjay Nair,sanjay.nair@hotmail.com,96116364,Delhi,2025-01-24,Speaker,Accessories,one,4331/-,10,Cash on Delivery,Shipped
+1863,  Ajay Nair ,AJAY.NAIR23@HOTMAIL.COM,9000456372,Chennai,09.02.2025,Router,Office,1,2727.41,0,Upi,Cancelled
+1864,PRAKASH GUPTA,prakash.gupta@gmail.com,,N/A,2025-05-30,Headphones,Accessories,1,2588.46,0%,Credit Card,Delivered
+1865,Vijay Nair,VIJAY.NAIR@GMAIL.COM,9133077447,-,NULL,Keyboard ,Accessories,1,1599.27,10,UPI,Returned
+1866,  Farah Anand ,FARAH.ANAND23@YAHOO.COM,09503635642,Chennai,20/05/2025,Webcam,Accessories,-,2996.91,0,UPI,SHIPPED
+1867,anita babu,anita.babu@yahoo.com,9264460826,KOCHI,2025-01-11,Keyboard,Accessories,1,1384.67,NULL,Debit Card,CANCELLED
+1868,Sneha Singh,SNEHA.SINGH1@YAHOO.COM,9987012365,Bangalore,03-Dec-24,Mouse,Accessories,NULL,N/A,0,Credit Card,Returned
+1869,  Naveen Iyer ,naveen.iyer@yahoo.com,9986249692,Bangalore,2024-10-27,Router,Office,3,nan,10,upi,Cancelled
+1870,Prakash Das,prakash.dasoutlook.com,97188 85061,Chennai,26/05/2024,Mouse,Accessories,1,760.67,5,credit card,SHIPPED
+1871,Dinesh Reddy,dinesh.reddy@hotmail.com,9553358029,Chennai,2025-01-22,router,Office,3,3046.95,10,Net Banking,Cancelled
+1872,Ravi Sharma,ravi.sharma@hotmail.com,95234 67413,Delhi ,2024-04-19,Monitor,Electronics,1,"11,216.50",0,UPI,Delivered
+1873,  Ravi Raj ,ravi.raj23@outlook.com,91063-46502,Hyderabad,2024-11-18,Monitor,Electronics,1,12419.2,0%,net banking,Delivered 
+1874,Lakshmi Sharma,lakshmi.sharma1@gmail.com,9842572396,Bangalore,19.03.2024,Keyboard,Accessories,1,"₹1,356",20,cash on delivery,  Delivered 
+1875,Sanjay Nair,sanjay.nair@hotmail.com,96116364,Delhi,2025-01-24,Speaker,Accessories,one,4331/-,10,Cash on Delivery,Shipped
+1876,Karthik Anand,karthik.anand@outlook.com,9944311446,Bangalore,2024-12-16,Monitor,Electronics,1,12414.27,0,Net Banking,Cancelled
+1877,Prakash Gupta,prakash.gupta1@gmail.com,99811-62165,Chennai,16/08/2024,Laptop,Electronics,2,50190.78,,NULL,Shipped
+1878,Divya Babu ,N/A,93351 39441,Mumbai,2024-08-13,Mouse,Accessories,2,804/-,0,debit card,DELIVERED
+1879,Anita Singh,anita.singh@yahoo.com,+91-9840342502,-,19/03/2025,Printer,  Office ,4,8152.21,0%,Debit Card,Pending
+1880,Prakash  Das,prakash.das23@gmail.com,99182-48354,hyderabad,11-12-2024,router,Office,2,3041.99,5%,DEBIT CARD,Shipped
+1881,Ajay Verma,AJAY.VERMA1@OUTLOOK.COM,92613-67723,Chennai,18-May-25,Headphones,Accessories,5,2656.5,0%,Cash on Delivery,Delivered
+1882,Karthik Anand,nan,9944311446,BANGALORE,Oct 11 2024,Mouse,Accessories,2,804.36,0,net banking,Pending
+1883,Suresh Reddy,suresh.reddy1@gmail.com,9402525247,Chennai,2024/11/05,Mouse,Accessories,4,724.23,10%,UPI,Delivered
+1884,Anita Roy,anita.roy@gmail.com,9494453070,Hyderabad,2025-05-17,  Keyboard ,Accessories,4,"1,568.33",10,Cash on Delivery,  Delivered 
+1885,Deepa  Das,DEEPA.DAS@YAHOO.COM,9827291492,MUMBAI,Jun 01 2025,Mouse,Accessories,1,NULL,0,CreditCard,Delivered
+1886,Suresh Verma,suresh.verma1@hotmail.com,9757809646,bangalore,2025/02/16,Keyboard,Accessories,1,1359.63,20,CREDIT CARD,Returned
+1887,Vijay Reddy,vijay.reddy@yahoo.com,9176118736,Kochi,31.03.2025,Monitor,Electronics,1,Rs. 11108,15,Credit Card,Delivered
+1888,Manoj Nair,nan,+91-9932595710,Hyderabad,2024-02-04,Printer,Office,1,8573.92,5,upi,
+1889,GOKUL SHARMA,gokul.sharma1@hotmail.com,nan,Madurai,2025/05/13,Headphones,Accessories,1,2610/-,5,Net Banking,Delivered
+1890,Deepa Das,deepa.das@yahoo.com,9827291492,mumbai,2024-10-12,Mouse,,1,Rs. 762,nan,CreditCard,Delivered
+1891,Priya Patel,priya.patel@yahoo.com,958028044,Madurai,May 28 2024,Headphones,Accessories,1,2434.41,0,UPI,Pending
+1892,Revathi Anand,revathi.anand1@yahoo.com,994198304,Delhi,28/12/2024,Keyboard,ACCESSORIES,1,1487.34,5%,UPI,Delivered
+1893,Anita Roy,ANITA.ROY@HOTMAIL.COM,99855-26432,Bangalore,20-05-2024,  Mouse ,Accessories,1,870.87,15,upi,Delivered
+1894,SNEHA GUPTA,SNEHA.GUPTA1@YAHOO.COM,9145563020,Chennai,09-09-2024,Speaker,Accessories,1,4387.08,0%,U.P.I,Cancelled
+1895,  Farah Anand ,farah.anand23@yahoo.com,95036-35642,Chennai,2024/07/11,Monitor,Electronics,1,12354.15,0,Credit Card,DELIVERED
+1896,nandini gupta,nandini.gupta1@yahoo.com,9988265135,,19-09-2024,Router,Office,2,2530.91,10,UPI,Delivered
+1897,Arun Devi,arun.devi@gmail.com,+91-9578025123,CHENNAI,2025-03-26,Speaker,Accessories,2,4085.92,0%,CreditCard,Delivered
+1898,Sanjay Nair,sanjay.nair@hotmail.com,None,Delhi,18.10.2024,Headphones,Accessories ,1,"₹2,297",0%,UPI,  Delivered 
+1899,Swathi Pillai,swathi.pillai1@hotmail.com,93292-47563,Mumbai ,2025-03-04,HEADPHONES,Accessories,1,2390.28,0,CashonDelivery,Delivered
+1900,  Nandini Menon ,nandini.menon@gmail.com,96270 81878,Hyderabad,08/04/2025,Printer,Office,4,"8,729.79",20,UPI,  Delivered 
+1901,Arun Devi,arun.devi@gmail.com,9578025123,CHENNAI,2024-04-09,Mouse,Accessories,1,782.5,0,Cash on Delivery,delivered
+1902,None,harish.raj1@yahoo.com,+91-9503969410,Kochi,03.12.2024,  Monitor ,Electronics,1,12670.92,0,UPI,  Returned 
+1903,GOKUL NAIR,gokul.nair1@yahoo.com,9228022758,CHENNAI,12-Feb-24,Headphones,Accessories,4,2582.66,10,U.P.I,Delivered
+1904,Swathi Gupta,SWATHI.GUPTA23@GMAIL.COM,9216537265,,Feb 16 2025,Printer,Office,1,9003.63,20,CashonDelivery,Delivered
+1905,Ravi Das,RAVI.DAS@GMAIL.COM,9259618773,Chennai,2024-10-14,Tablet,Electronics,1,19841.2,10,UPI,Delivered
+1906,Vijay  Roy,VIJAY.ROY23@YAHOO.COM,09692430751,Hyderabad,2024/08/06,Speaker,Accessories,2,Rs. 4914,15%,UPI,Delivered
+1907,  Divya Pillai ,divya.pillai@outlook.com,9199954139,Kochi,16.06.2024,Monitor,Electronics,2,12427.28,0,CreditCard,Pending
+1908,Deepa Kumar,deepa.kumar@gmail.com,9401555315,Chennai,10-Feb-24,  Keyboard ,Accessories,2,"1,531.14",15,CASH ON DELIVERY,Cancelled
+1909,Priya Patel,priya.patel@hotmail.com,9016490711,chennai,24-08-2024,Headphones,  Accessories ,None,2318.57,20,U.P.I,Delivered
+1910,Suresh Anand,suresh.anand@hotmail.con,9984342407,Bangalore,2024-09-03,Monitor,Electronics,1,12356.12,0,UPI,DELIVERED
+1911,Anita Sharma,anita.sharma@gmail.com,9896605353,hyderabad,Oct 27 2024,Speaker,Accessories,1,4356.15,0,net banking,delivered
+1912,Ajay Menon,ajay.menon1@gmail.com,93821-44229,BANGALORE,20/04/2024,Router ,Office,2,3052.82,10,UPI,DELIVERED
+1913,Swathi Menon,swathi.menon@yahoo.com,9955076204,Kolkata,14-Jul-24,  Webcam ,Accessories,1,3238.27,20%,Credit Card,Pending
+1914,KARTHIK ANAND,KARTHIK.ANAND@OUTLOOK.COM,9944311446,Bangalore,Oct 18 2024,Mouse,ACCESSORIES,2,844.54,0,Credit Card,Delivered
+1915,REVATHI ANAND,revathi.anand1@yahoo.com,9941983041,Delhi,2024-12-07,Monitor,Electronics,1,12458.23,nan,upi,Pending
+1916,Prakash Iyer ,prakash.iyer1@yahoo.com,9426295735,Bangalore,16/01/2025,Mouse,Accessories,2,821.05,N/A,CREDIT CARD,Pending
+1917,Revathi Anand,revathi.anand1@yahoo.com,99419 83041,N/A,2024/02/09,monitor,Electronics,1,Rs. 11136,5,CashonDelivery,Cancelled
+1918,Priya Singh,N/A,93186 42081,Bangalore,21/08/2024,Keyboard,Accessories,1,1441.03,15,CreditCard,Pending
+1919,HARISH RAJ,HARISH.RAJ1@YAHOO.COM,95039 69410,Kochi,2025-04-29,Monitor,Electronics,1,13159.93,10,Credit Card,delivered
+1920,Swathi Menon,swathi.menon@yahoo.com,9955076204,None,2024/06/15,Headphones,  Accessories ,5,2499.46,10,Debit Card,pending
+1921,Sanjay Reddy,sanjay.reddy@outlook.com,NULL,  Bangalore ,None,Mouse,Accessories,3,790/-,,UPI,Delivered
+1922,Prakash Gupta,-,9743241187,Chennai,2024-11-15,Monitor,Electronics,1,13108.49,0,DebitCard,Shipped 
+1923,Nandini Devi,nandini.devi@hotmail.com,9342856565,Bangalore,22.12.2024,Printer,Office,2,9228/-,0,CreditCard,Delivered
+1924,Naveen  Reddy,naveen.reddy1@gmail,93885 21753,  Hyderabad ,2024-03-30,Keyboard,accessories,4,1560.0,10%,cash on delivery,Delivered
+1925,ajay verma,ajay.verma1@outlook.com,9261367,Chennai,2024/01/28,keyboard,Accessories,1,1398.99,20%,Cash on Delivery,delivered
+1926,Prakash Verma,PRAKASH.VERMA23@YAHOO.COM,9181039937,Kochi,09-Nov-24,Keyboard,Accessories,None,1408.03,0,UPI,Shipped
+1927,  Farah Singh ,FARAH.SINGH@GMAIL.COM,+91-9602338446,Chennai,Jul 16 2024,Mouse,Accessories,1,870.87,10%,Debit Card,Cancelled
+1928,Arun Pillai,arun.pillai@yahoo.com,93042-95770,Pune,27/01/2024,Tablet,  Electronics ,2,"24,057.59",15,CashonDelivery,Cancelled
+1929,  Revathi Krishnan ,REVATHI.KRISHNAN@HOTMAIL.COM,9224036414,chennai,25-Jan-25,Mouse,Accessories,1,Rs. 831,,UPI,  Delivered 
+1930,anita verma,anita.verma@yahoo.com,99642-81173,BANGALORE,2025-03-29,Tablet,Electronics,2,23751.49,20%,credit card,Pending
+1931,Nandini Patel,NANDINI.PATEL@GMAIL.COM,9811506454,Chennai,Jan 24 2024,  Laptop ,Electronics,1,50837.53,10%,cash on delivery,Delivered
+1932,Arun Pillai,nan,9304295770,Pune,28/11/2024,Router,nan,2,"2,930.00",20,N/A,SHIPPED
+1933,Swathi Nair,swathi.nair@hotmail.com,09960299802,DELHI,15-Mar-24,Speaker,Accessories,2,4397.66,10%,Upi,Delivered
+1934,Karthik Kumar,karthik.kumar23@hotmail.com,09053323099,Kolkata,2024-07-08,MOUSE,Accessories ,5,779.73,0,Credit Card,DELIVERED
+1935,Manoj Devi,manoj.devi23@hotmail.com,97041 88817,Chennai,16-Nov-24,Monitor,Electronics,1,12217/-,5,Debit Card,DELIVERED
+1936,Deepa Iyer ,deepa.iyer23@gmail.com,91708 00391,Kolkata,19/03/2024,Monitor,  Electronics ,1,"₹12,594",15,UPI,Delivered
+1937,Prakash Gupta,prakash.gupta1@outlook.com,+91-9743241187,Chennai,28-Feb-25,Keyboard,accessories,3,"1,589.86",N/A,UPI,NULL
+1938,Karthik Babu,None,9198550171,Chennai,03.10.2024,Laptop,electronics,1,53656.42,5,Credit Card,  Delivered 
+1939,Nandini Patel,nandini.patel@gmail.com,91336295,Pune,2024-06-01,  Mouse ,Accessories,2,766.82,-,Debit Card,Delivered
+1940,prakash gupta,PRAKASH.GUPTA@GMAIL.COM,9910397267,Kochi,18/10/2024,Keyboard,Accessories,N/A,1646.39,15,NetBanking,Delivered
+1941,  Vijay Anand ,vijay.anand1@hotmail.com,9087337530,hyderabad,2024-12-19,Printer,Office,2,"₹8,701",5%,CashonDelivery,Delivered
+1942,Nisha Ali,nisha.ali@outlook.com,9930663561,BANGALORE,2025-05-04,Printer,Office,1,8993.03,0,Credit Card,delivered
+1943,NULL,deepa.das@yahoo.com,98272-91492,,2025-05-06,Tablet,Electronics,1,23797.31,0,UPI,Pending
+1944,Naveen  Reddy,NAVEEN.REDDY1@GMAIL.COM,93885 21753,Hyderabad,07-Jul-24,Laptop,Electronics,1,51400.58,5,Credit Card,Delivered
+1945,  Nisha Devi ,nisha.devi23@hotmail.com,95405 35849,chennai,20/05/2025,Tablet,Electronics,1,"₹20,244",5,Debit Card,Delivered
+1946,Divya Babu,DIVYA.BABU1@YAHOO.COM,93351 39441,mumbai,01-May-24,Speaker,Accessories,1,"4,241.38",5%,gpay/upi,Delivered
+1947,Suresh Patel,suresh.patel@gmail.com,91579-76971,Mumbai,2024-12-17,Monitor,Electronics,1,13037/-,0%,Net Banking,Delivered
+1948,Vijay Anand,None,9087337530,Hyderabad,13-11-2024,Headphones,Accessories,3,2582.4,-,UPI,Shipped
+1949,PRIYA GUPTA,NULL,989904283,CHENNAI,2025/02/05,  Laptop ,Electronics,1,Rs. 56322,10,DebitCard,Pending
+1950,suresh ali,suresh.ali23@yahoo.com,9423889068,NULL,2024-06-14,Mouse,Accessories,2,874.9,N/A,CreditCard,DELIVERED
+1951,  Prakash Verma ,prakash.verma23@yahoo,9181039937,  Kochi ,2025-03-17,Webcam,Accessories,1,"3,342.24",15,Debit Card,Pending
+1952,Divya Krishnan,divya.krishnan1@yahoo.com,95674-64629,Mumbai,20-11-2024,Webcam,nan,-1,3487.77,15%,Cash on Delivery,Delivered
+1953,sanjay babu,sanjay.babu@outlook,93351-68815,Chennai,29-Jan-24,Router,Office,4,Rs. 2973,5%,Cash on Delivery,Delivered
+1954,Revathi Pillai ,revathi.pillai1@gmail.com,9775142306,Kolkata ,2024-07-06,Speaker,Accessories,1,4476.97,15%,UPI,SHIPPED
+1955,Swathi Anand,swathi.anand23@hotmail.com,+91-9045424956,Pune,22-Apr-25,  Mouse ,Accessories,4,822.2,10,DEBIT CARD,Shipped
+1956,Suresh Sharma,SURESH.SHARMA1@YAHOO.COM,9912665597,Bangalore,Nov 24 2024,Speaker,Accessories,1,4095.0,0,CREDIT CARD,Pending
+1957,  Sneha Reddy ,sneha.reddy@outlook.com,9413981961,Chennai,Nov 29 2024,Webcam,Accessories,1,3128.6,0,CREDIT CARD,delivered
+1958,Arun Sharma,arun.sharma1@hotmail,9688872864,  Mumbai ,2024-01-05,Speaker,Accessories,2,Rs. 4571,0,Credit Card,Returned
+1959,DIVYA PATEL,nan,+91-9741572022,Kochi,nan,Webcam,  Accessories ,3,3491.42,10,UPI,Shipped
+1960,Swathi Sharma,swathi.sharma23@hotmail.com,9352199928,KOCHI,2024-04-24,Monitor,ELECTRONICS,1,12171.75,5,upi,Delivered
+1961,Rohit Das,rohit.das@yahoo.com,NULL,  Chennai ,11-Jan-25,Webcam ,Accessories,4,"3,356.56",0,Debit Card,Delivered
+1962,Nisha Menon,nisha.menon@hotmail.con,9352547168,Mumbai,05/08/2024,Router,office,2,"₹2,698",0,Credit Card,Delivered
+1963,Dinesh Ali,dinesh.ali@outlook.com,+91-9822114772,Delhi,Sep 09 2024,Router,Office,NULL,2940.88,0,Credit Card,Pending
+1964,Rohit Kumar,ROHIT.KUMAR@GMAIL.COM,9109487469,Chennai,10-04-2025,  Mouse ,-,1,742/-,0,U.P.I,Pending
+1965,Anita Nair,ANITA.NAIR@YAHOO.COM,9874165392,Chennai,2024-10-01,Monitor,Electronics,1,12183.37,5,UPI,Delivered
+1966,Swathi  Raj,SWATHI.RAJ@GMAIL.COM,9700200756,  Mumbai ,2024-03-26,Mouse,Accessories,1,737.43,0,Credit Card,cancelled
+1967,Ravi Sharma,RAVI.SHARMA@HOTMAIL.COM,9523467413,Delhi,2025-06-21,LAPTOP,Electronics,1,-500,-,Cash on Delivery,Delivered
+1968,ANITA BABU,anita.babu@yahoo.com,9264460826,Kochi,NULL,Speaker,  Accessories ,4,"4,175.61",0,CASH ON DELIVERY,DELIVERED
+1969,Sneha Singh,SNEHA.SINGH1@YAHOO.COM,99870 12365,Bangalore,2024-06-13,Mouse,Accessories,3,755.81,0,nan,Pending
+1970,SWATHI RAJ,swathi.raj@gmail.com,9700200756,Mumbai,2024-12-31,Printer,Office,2,8483.38,10,Debit Card,Delivered
+1971,Ayesha Krishnan,ayesha.krishnan@yahoo.com,9752764464,Mumbai,10/09/2024,Printer,Office,5,7745.16,5,cash on delivery,Delivered
+1972,Anita Verma,anita.verma@@yahoo.com,9964281173,Bangalore,23/11/2024,Tablet,Electronics,1,"23,958.67",0%,CASH ON DELIVERY,Pending
+1973,Sneha Devi,sneha.devi23@@gmail.com,None,Hyderabad,08/04/2024,Mouse,Accessories,3,761.10,0,U.P.I,CANCELLED
+1974,Naveen Sharma,naveen.sharma@hotmail.com,9499065055,-,Oct 24 2024,Keyboard,Accessories,1,1442.32,10,NetBanking,Delivered
+1975,Sneha Gupta,sneha.gupta1@yahoo.com,+91-9145563020,Chennai,2025-02-16,Printer,Office,2,9255.31,5%,Upi,Delivered
+1976,Nandini Kumar,nandini.kumar23@yahoo.com,9219935215,Kochi,06/11/2024,Webcam,Accessories,1,"3,477.02",5,debit card,shipped
+1977,  Nisha Rao ,nisha.rao@hotmail.com,9639300837,Chennai,27.10.2024,Monitor,Electronics,1,11396.01,0%,U.P.I,  Delivered 
+1978,NULL,vijay.verma@gmail.com,9163367654,Mumbai,2024-11-22,Headphones,Accessories,1,"2,507.65",5,Debit Card,Delivered
+1979,prakash gupta,PRAKASH.GUPTA@GMAIL.COM,9910397267,Kochi,18/10/2024,Keyboard,Accessories,N/A,1646.39,15,NetBanking,Delivered
+1980,kavya patel,KAVYA.PATEL@OUTLOOK.COM,9534476163,Hyderabad,Jun 17 2024,Monitor,Electronics,1,10993.51,15,CREDIT CARD,Delivered
+1981,Imran Ali,imran.ali@outlook.com,+91-9697631721,Mumbai,02/03/2024,HEADPHONES,Accessories,2,"2,654.47",15,gpay/upi,Delivered
+1982,  Arun Babu ,arun.babu@hotmail.con,9652962561,Pune,2024-03-15,Webcam,accessories,2,3155.81,0,UPI,delivered
+1983,Gokul Devi,gokul.devi23@hotmail,9421496963,Mumbai,2025-03-28,Mouse,Accessories,three,830.94,10,upi,Delivered
+1984,Karthik  Gupta,karthik.gupta1@gmail.com,9963838722,  Mumbai ,2024-11-05,Mouse,Accessories,1,823.09,20%,Debit Card,Delivered
+1985,Revathi Devi,REVATHI.DEVI@HOTMAIL.COM,9709592038,Chennai,01-Mar-25,Tablet,Electronics,1,22309.61,15%,UPI,Delivered
+1986,Ajay Anand,ajay.anand1@outlook.com,9519259598,Chennai,,Router ,Office,1,2902/-,0,Cash on Delivery,Shipped
+1987,Imran Rao,imran.rao1@yahoo.com,+91-9190156218,chennai,25-05-2025,Keyboard,Accessories,1,1426.17,15,upi,Delivered
+1988,Meena Pillai,meena.pillai@outlook.com,9823787,BANGALORE,13.09.2024,Mouse,Accessories,2,Rs. 766,5,Debit Card,Delivered
+1989,Harish Patel,HARISH.PATEL23@OUTLOOK.COM,09491258756,madurai,2025-06-11,Laptop,Electronics,1,54585.7,15,Upi,Shipped
+1990,Deepa Devi,deepa.devi23@hotmail.com,9861057122,  Kolkata ,29-12-2024,Headphones,nan,1,2695.1,0%,UPI,Delivered
+1991,Divya Verma,-,9328168585,Bangalore,Aug 11 2024,Headphones,Accessories,2,2444.98,10,Credit Card,Returned
+1992,Rohit Iyer,rohit.iyer1@outlook.com,9918287122,BANGALORE,N/A,Speaker,Accessories,2,4125.27,0%,Credit Card,returned
+1993,Naveen Devi,naveen.devi1@outlook.com,9183658012,Bangalore,2024-05-07,Mouse,Accessories,1,878.0,0%,UPI,Delivered
+1994,Revathi Anand,revathi.anand1@yahoo.com,9941983041,DELHI,2024-11-25,Mouse,Accessories,,825.42,5,UPI,Delivered
+1995,SANJAY REDDY,sanjay.reddy@outlook.com,9417874851,Bangalore ,2024/04/10,Headphones,Accessories,1,2656.16,10,gpay/upi,Shipped
+1996,rohit kumar,ROHIT.KUMAR@GMAIL.COM,9109487469,Chennai,12-Aug-24,Mouse,Accessories,2,₹838,15,UPI,  Delivered 
+1997,Kavya Singh,kavya.singh@outlook.com,91817 11111,Chennai,02-12-2024,Monitor,Electronics,N/A,11371.35,10%,Debit Card,Pending
+1998,Meena Pillai,meena.pillai@outlook.com,98237 87183,Bangalore,11/05/2024,Headphones,Accessories,1,2729.05,0%,CASH ON DELIVERY,  Returned 
+1999,Suresh Sharma,suresh.sharma1@yahoo.com,+91-9912665597,,20/04/2024,Printer,Office,1,8920.03,15,UPI,Delivered
+2000,VIJAY ANAND,vijay.anand1@hotmail.com,90873-37530,Hyderabad,2025-04-17,Keyboard,Accessories,1,1555.1,5,CreditCard,Delivered
